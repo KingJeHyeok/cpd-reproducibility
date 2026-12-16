@@ -45,11 +45,26 @@ sources carry copyleft licences:
 The companion pipeline's other calibration sources (Morrow, Tesla, LG HG2, Samsung 30T, Turnigy,
 Uwalaka, Khan, UCCS) are all CC BY 4.0 — see `paper/dt/refs_licence_audit.md` §B for the full map.
 
-⟨AUTHOR⟩ Confirm whether the shipped CPD artifacts contain any value *derived from* the Tier B
-calibration. If the station calibration enters only as a frozen constant already published in the
-companion work (not as a redistributed SB LiMotive / Plett adaptation), the CPD deposit triggers no
-SA/NC obligation and §3's recipe route is a courtesy, not a requirement. If any shipped file is a
-direct adaptation of SB LiMotive or Plett, apply §3.
+**Finding (traced in code, 2026-12-16).** The H3 station harness `analysis/cpd/h3_harness.py` imports
+the companion simulation model `e2e3_replay` (`analysis/e2e3_replay.py` + `analysis/dt_sim.py`), which
+`read`s a frozen `CALIBRATION` artifact — this is the Tier B inherited calibration fit from the cell
+datasets, SB LiMotive and Plett among them. **That simulator and its calibration are NOT in this
+deposit** (the bundle ships `analysis/cpd/` and `paper/cpd/` only). Consequences:
+
+- **The shipped CPD artifacts do not redistribute any SB LiMotive / Plett adaptation.** The deposited
+  detector, harness, frozen configs, committed shift replays, primary decisions, aggregate/stratified
+  results, and hashes are MIT (code) / CC BY 4.0 (records) and are self-contained for **verifying** the
+  reported H3 endpoints (a reader reads the committed result JSONs; no re-simulation needed). No SA/NC
+  obligation is triggered by what is shipped.
+- **Re-running the H3 station simulation** additionally requires the companion simulator and its
+  inherited calibration, which is regenerated from the separately-licensed sources (CC BY 4.0 plus the
+  two ShareAlike sources) via the companion pipeline. The deposit does not redistribute it; §3 applies
+  to anyone reconstructing it.
+
+⟨AUTHOR⟩ Two optional decisions: (i) ship the companion simulator *code* (`e2e3_replay.py`, `dt_sim.py`
+and their import closure — MIT) so full re-simulation needs only the calibration rebuilt via recipe;
+(ii) deposit the exact Plett files used to a non-commercial Zenodo record and cite that DOI (clean fix
+for the no-DOI toolbox below).
 
 ## 3. The ShareAlike / NonCommercial resolution (Tier B only)
 
@@ -66,6 +81,14 @@ direct adaptation of SB LiMotive or Plett, apply §3.
   - derived from Plett → CC BY-NC-SA 4.0 (this also makes the whole archive effectively
     non-commercial, which ⟨AUTHOR⟩ must accept);
   - a file adapted from both SB LiMotive **and** Plett → still cannot ship; rebuild via recipe.
+- **Plett ESC toolbox has no DOI (link-rot risk).** Pin it so the central experiment stays
+  reconstructable. Verified facts (from `paper/dt/refs_licence_audit.md`): URL
+  `http://mocha-java.uccs.edu/BMS1/CH02/ESCtoolbox.zip`, size `1,189,898,118` bytes, Last-Modified
+  `2023-07-24`, Web Archive fallback
+  `http://web.archive.org/web/20230103094538/http://mocha-java.uccs.edu/BMS1/CH02/ESCtoolbox.zip`.
+  ⟨AUTHOR⟩ Add the SHA-256 of the exact copy you used (compute locally — the file is ~1.19 GB, not
+  downloaded here), or, cleaner, deposit the used files to a non-commercial Zenodo record under
+  CC BY-NC-SA 4.0 and cite that DOI instead of the bare URL.
 - **Model weights:** never redistribute; list tag + digest. Qwen2.5-14B Apache-2.0; nomic-embed-text
   v1.5 Apache-2.0; Meta-Llama-3-8B-Instruct under the Llama 3 Community License; Ollama and
   llama.cpp MIT.
