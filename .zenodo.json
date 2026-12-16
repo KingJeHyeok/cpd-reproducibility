@@ -1,13 +1,12 @@
 {
-  "_comment": "Zenodo deposit metadata draft (.zenodo.json). AUTHOR must fill ORCIDs and, after minting, the self DOI. Place this at the root of the GitHub release that Zenodo archives, or paste fields into the Zenodo web form. Keys follow the Zenodo/InvenioRDM legacy deposit schema.",
   "title": "Reproducibility archive for \"Closed-Loop Cyber-Physical Defense With Per-Pack Physical Consistency and Response Verification for Remotely Operated UAV Battery Swap Stations\"",
   "upload_type": "software",
-  "description": "Code, frozen configurations, pre-registration protocols, single-use TEST ledgers, input hashes, primary decisions, aggregate and stratified results, run logs, and rebuild recipes for the three pre-registered studies (H1 per-pack physical consistency; H2 CAN cross-signal consistency; H3 closed D1-D6 station defence loop) reported in the IEEE Access paper. Raw source battery datasets and the derived station-calibration inputs that combine ShareAlike and NonCommercial-ShareAlike sources are NOT redistributed; see recipes/ to re-fetch and rebuild them and hashes/INPUT_HASHES.sha256 to verify. Model weights are identified by tag and digest only. Code is MIT; the paper's own records are CC BY 4.0; see LICENSE_MANIFEST.md.",
+  "description": "Code, frozen configurations, pre-registration protocols, single-use TEST ledgers, input hashes, primary decisions, aggregate and stratified results, run logs, and rebuild recipes for the three pre-registered studies (H1 per-pack physical consistency; H2 CAN cross-signal consistency; H3 closed D1-D6 station defence loop) reported in the IEEE Access paper. Raw source battery datasets and the derived station-calibration inputs that combine ShareAlike and NonCommercial-ShareAlike sources are NOT redistributed; see recipes/ to re-fetch and rebuild them and hashes/INPUT_HASHES.sha256 to verify. Three large DEV diagnostic dumps are listed in LARGE_FILES.sha256 rather than shipped. Model weights are identified by tag and digest only. Code is MIT; the paper's own records are CC BY 4.0; see LICENSE_MANIFEST.md.",
   "creators": [
-    {"name": "Ahn, Je Hyeok", "affiliation": "Kumoh National Institute of Technology", "orcid": "⟨AUTHOR: 0000-0000-0000-0000⟩"},
-    {"name": "Baek, Jun-Hye", "affiliation": "Kumoh National Institute of Technology", "orcid": "⟨AUTHOR⟩"},
-    {"name": "Yang, Heui-Kyeong", "affiliation": "Kumoh National Institute of Technology", "orcid": "⟨AUTHOR⟩"},
-    {"name": "Lee, Jae-Min", "affiliation": "Kumoh National Institute of Technology", "orcid": "⟨AUTHOR⟩"}
+    {"name": "Ahn, Je Hyeok", "affiliation": "Kumoh National Institute of Technology"},
+    {"name": "Baek, Jun-Hye", "affiliation": "Kumoh National Institute of Technology"},
+    {"name": "Yang, Heui-Kyeong", "affiliation": "Kumoh National Institute of Technology"},
+    {"name": "Lee, Jae-Min", "affiliation": "Kumoh National Institute of Technology"}
   ],
   "license": "MIT",
   "access_right": "open",
@@ -21,11 +20,10 @@
     "reproducibility"
   ],
   "related_identifiers": [
-    {"identifier": "⟨AUTHOR: paper DOI once assigned by IEEE Access⟩", "relation": "isSupplementTo", "scheme": "doi"},
-    {"identifier": "10.1184/R1/14226830.v3", "relation": "references", "scheme": "doi", "resource_type": "dataset"},
-    {"identifier": "10.5281/zenodo.10462796", "relation": "references", "scheme": "doi", "resource_type": "dataset"},
-    {"identifier": "10.17632/f7xyzyrc58.2", "relation": "references", "scheme": "doi", "resource_type": "dataset"},
-    {"identifier": "10.5683/SP3/LFPKAS", "relation": "isDerivedFrom", "scheme": "doi", "resource_type": "dataset"}
+    {"identifier": "10.1184/R1/14226830.v3", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.10462796", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.17632/f7xyzyrc58.2", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.5683/SP3/LFPKAS", "relation": "isDerivedFrom", "scheme": "doi"}
   ],
-  "notes": "Direct study inputs are CC BY 4.0: CMU eVTOL (figshare 10.1184/R1/14226830.v3, H1), ROAD CAN (Zenodo 10.5281/zenodo.10462796, H2), and Selim FDI noise (Mendeley 10.17632/f7xyzyrc58.2). The inherited station calibration additionally draws on SB LiMotive (Borealis 10.5683/SP3/LFPKAS, CC BY-SA 4.0) and the Plett ESC toolbox (http://mocha-java.uccs.edu/BMS1/CH02/ESCtoolbox.zip, CC BY-NC-SA 4.0); any artifact derived from those two is not redistributed (rebuild via recipes/). See LICENSE_MANIFEST.md. ⟨AUTHOR: confirm whether any shipped file is a direct adaptation of SB LiMotive or Plett.⟩"
+  "notes": "Direct study inputs are CC BY 4.0: CMU eVTOL (figshare 10.1184/R1/14226830.v3, H1), ROAD CAN (Zenodo 10.5281/zenodo.10462796, H2), and Selim FDI noise (Mendeley 10.17632/f7xyzyrc58.2). The inherited station calibration additionally draws on SB LiMotive (Borealis 10.5683/SP3/LFPKAS, CC BY-SA 4.0) and the Plett ESC toolbox (CC BY-NC-SA 4.0); any artifact derived from those two is not redistributed. See LICENSE_MANIFEST.md."
 }

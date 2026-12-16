@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite it as below."
+title: "Reproducibility archive for \"Closed-Loop Cyber-Physical Defense With Per-Pack Physical Consistency and Response Verification for Remotely Operated UAV Battery Swap Stations\""
+type: software
+authors:
+  - family-names: "Ahn"
+    given-names: "Je Hyeok"
+    affiliation: "Kumoh National Institute of Technology"
+  - family-names: "Baek"
+    given-names: "Jun-Hye"
+    affiliation: "Kumoh National Institute of Technology"
+  - family-names: "Yang"
+    given-names: "Heui-Kyeong"
+    affiliation: "Kumoh National Institute of Technology"
+  - family-names: "Lee"
+    given-names: "Jae-Min"
+    affiliation: "Kumoh National Institute of Technology"
+license: MIT
+version: v1.0.0
+date-released: "2026-12-16"
