@@ -868,6 +868,8 @@ A derived row includes its formula.
 | `h1.primary.no_retrieval.clean_fpr_5pct` | 0.03314917127071823 | 3.31% | pre-specified secondary | `analysis/cpd/out/h1_test_results.json#/test/No retrieval/clean_fpr/0.05` |  |
 | `h1.primary.no_retrieval.macro_tpr_1pct` | 0.24809260720862936 | 24.81% | confirmatory | `analysis/cpd/out/h1_test_results.json#/test/No retrieval/macro_tpr_at_severity_0.5/0.01` |  |
 | `h1.primary.no_retrieval.macro_tpr_5pct` | 0.4722441462772954 | 47.22% | pre-specified secondary | `analysis/cpd/out/h1_test_results.json#/test/No retrieval/macro_tpr_at_severity_0.5/0.05` |  |
+| `h1.primary.per_cell.d1.tpr_max` | 0.7386489479512736 | 73.86% | exploratory | `analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH17/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH22/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH24/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH25/B1/difference` | max of per-cell D1 minus B1 macro TPR (B1 scores zero) |
+| `h1.primary.per_cell.d1.tpr_min` | 0.5859213250517598 | 58.59% | exploratory | `analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH17/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH22/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH24/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH25/B1/difference` | min of per-cell D1 minus B1 macro TPR (B1 scores zero) |
 
 ### Protocol
 

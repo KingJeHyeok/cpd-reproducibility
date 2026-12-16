@@ -1,13 +1,31 @@
 {
-  "title": "Reproducibility archive for \"Closed-Loop Cyber-Physical Defense With Per-Pack Physical Consistency and Response Verification for Remotely Operated UAV Battery Swap Stations\"",
+  "title": "Reproducibility archive for \"SwapGuard: Closed-Loop Defense Against False Telemetry in UAV Battery Swap Stations\"",
   "upload_type": "software",
-  "description": "Code, frozen configurations, pre-registration protocols, single-use TEST ledgers, input hashes, primary decisions, aggregate and stratified results, run logs, and rebuild recipes for the three pre-registered studies (H1 per-pack physical consistency; H2 CAN cross-signal consistency; H3 closed D1-D6 station defence loop) reported in the IEEE Access paper. Raw source battery datasets and the derived station-calibration inputs that combine ShareAlike and NonCommercial-ShareAlike sources are NOT redistributed; see recipes/ to re-fetch and rebuild them and hashes/INPUT_HASHES.sha256 to verify. Three large DEV diagnostic dumps are listed in LARGE_FILES.sha256 rather than shipped. Model weights are identified by tag and digest only. Code is MIT; the paper's own records are CC BY 4.0; see LICENSE_MANIFEST.md.",
+  "description": "This archive accompanies the SwapGuard study of dispatch decisions in a simulated UAV battery swap station. It contains the study code, protocols, configurations, run logs, input checksums and aggregate results for laboratory cell detection (H1), vehicle network recordings (H2) and simulated dispatch (H3). Version 1.0.4 rebuilds the 7,715 numerical entries and eight figures directly from the archived results. The experimental data and results are unchanged from v1.0.3. A new station simulation requires the separate simulator and its calibration. The source datasets, combined calibration inputs, model weights and three large development diagnostics are excluded. The code is available under the MIT License and the study records under CC BY 4.0.",
   "creators": [
-    {"name": "Ahn, Je Hyeok", "affiliation": "Kumoh National Institute of Technology", "orcid": "0009-0003-2927-5155"},
-    {"name": "Baek, Jun-Hye", "affiliation": "Kumoh National Institute of Technology"},
-    {"name": "Yang, Heui-Kyeong", "affiliation": "Kumoh National Institute of Technology"},
-    {"name": "Kim, Dong-Seong", "affiliation": "Kumoh National Institute of Technology", "orcid": "0000-0002-2977-5964"},
-    {"name": "Lee, Jae-Min", "affiliation": "Kumoh National Institute of Technology", "orcid": "0000-0001-6885-5185"}
+    {
+      "name": "Ahn, Je Hyeok",
+      "affiliation": "Kumoh National Institute of Technology",
+      "orcid": "0009-0003-2927-5155"
+    },
+    {
+      "name": "Baek, Jun-Hye",
+      "affiliation": "Kumoh National Institute of Technology"
+    },
+    {
+      "name": "Yang, Heui-Kyeong",
+      "affiliation": "Kumoh National Institute of Technology"
+    },
+    {
+      "name": "Kim, Dong-Seong",
+      "affiliation": "Kumoh National Institute of Technology",
+      "orcid": "0000-0002-2977-5964"
+    },
+    {
+      "name": "Lee, Jae-Min",
+      "affiliation": "Kumoh National Institute of Technology",
+      "orcid": "0000-0001-6885-5185"
+    }
   ],
   "license": "MIT",
   "access_right": "open",
@@ -21,10 +39,26 @@
     "reproducibility"
   ],
   "related_identifiers": [
-    {"identifier": "10.1184/R1/14226830.v3", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.5281/zenodo.10462796", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.17632/f7xyzyrc58.2", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.5683/SP3/LFPKAS", "relation": "isDerivedFrom", "scheme": "doi"}
+    {
+      "identifier": "10.1184/R1/14226830.v3",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.10462796",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.17632/f7xyzyrc58.2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5683/SP3/LFPKAS",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
   ],
   "notes": "Direct study inputs are CC BY 4.0: CMU eVTOL (figshare 10.1184/R1/14226830.v3, H1), ROAD CAN (Zenodo 10.5281/zenodo.10462796, H2), and Selim FDI noise (Mendeley 10.17632/f7xyzyrc58.2). The inherited station calibration additionally draws on SB LiMotive (Borealis 10.5683/SP3/LFPKAS, CC BY-SA 4.0) and the Plett ESC toolbox (CC BY-NC-SA 4.0); any artifact derived from those two is not redistributed. See LICENSE_MANIFEST.md."
 }

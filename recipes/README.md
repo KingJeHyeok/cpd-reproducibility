@@ -1,58 +1,24 @@
-# Recipes — re-fetch sources and rebuild derived inputs
+# Data and verification
 
-These wrap the repository's existing, frozen preparation scripts. Nothing here re-derives results;
-it only reconstructs the **inputs** a reader needs, then proves they match the paper's.
+Start with the [two build commands](../README.md#rebuild-the-reported-numbers). No external dataset is needed for the numerical rebuild.
 
-## 1. Fetch the source datasets
+## Mapping the study records
 
-Download each from its DOI into the layout `p1_audit.py` / `p1b_prepare.py` expect:
+Each entry in [ledger_inputs.json](../hashes/ledger_inputs.json) maps an original revision and path to a local file and the SHA-256 digest of the bytes read. The 47 entries use 38 files because some inputs are shared across snapshots. The reader checks the digest before extracting any values. For Git checkouts with Windows line endings, it also tests the LF representation against the same digest.
 
-| Dataset | DOI | Extract to |
-|---|---|---|
-| CMU eVTOL Battery Dataset (v3) | `10.1184/R1/14226830.v3` | `C:/BMS/external/cmu_evtol/` (44 files: 22 life-test CSV, 21 impedance CSV, README) |
-| ROAD CAN intrusion dataset | `10.5281/zenodo.10462796` | `C:/BMS/external/road/road.zip` (kept zipped; `road.zip` sha256 `0e4fe6ed…aea5f6`) |
-| Selim stealthy-FDI noise (v2) | `10.17632/f7xyzyrc58.2` | `C:/BMS/external/selim/` ⟨AUTHOR: confirm path and whether the station calibration consumes it⟩ |
+- The earlier H1 and H2 log snapshots are the first four and six events of the append-only [test ledger](../ledgers/out/test_ledger.jsonl), respectively. The manifest pins both prefixes and the complete log.
+- The archived [H3 report](../results/h3_test_report.md) includes a later correction to the discussion of the development comparison. The ledger reads only the results commit from that report. Its line and line number match the original snapshot. H3 numerical estimates come from the archived result files.
+- The exploratory cell-level adaptive results use a separate revision. Each ledger entry retains its original source and analysis status.
 
-On a machine other than the author's, change the `C:/BMS/external/...` roots at the top of
-`analysis/cpd/p1_audit.py` and `p1b_prepare.py` (constants `EXTERNAL`, `EVTOL`, `ROAD`) to wherever
-you extracted them. Do not rename the files inside — the manifests key on publisher checksums.
+[make_input_hashes.py](make_input_hashes.py) collects the checksums already recorded in the source audit, preparation manifest, H3 inventory and frozen configurations. [check_outputs.py](check_outputs.py) compares that output with [INPUT_HASHES.sha256](../hashes/INPUT_HASHES.sha256) and verifies the rebuilt files against [outputs.sha256](../hashes/outputs.sha256).
 
-## 2. Verify source integrity
+## Source records
 
-```bash
-python -I analysis/cpd/p1_audit.py        # writes analysis/cpd/out/p1_audit.json
-```
-This checks every source file against its publisher MD5/SHA-256 (eVTOL 44/44, ROAD 213 ZIP paths,
-Selim 4 payloads) and builds the inventory + mission index. It does **not** need the held-out TEST
-material; for TEST cells it records metadata only.
+| Data | Original source | Where to check the recorded inputs |
+| --- | --- | --- |
+| CMU eVTOL battery data | [Version 3](https://doi.org/10.1184/R1/14226830.v3) | [Preparation manifest](../results/out/p1b_manifest.json) |
+| ROAD vehicle network recordings | [Zenodo](https://doi.org/10.5281/zenodo.10462796) | [Source audit](../results/out/p1_audit.json) |
+| Selim offset data | [Version 2](https://doi.org/10.17632/f7xyzyrc58.2) | [Source audit](../results/out/p1_audit.json) |
+| Station model | [H3 input inventory](../results/out/h3_input_inventory_attempt_1.json) | [Calibration sources](../LICENSE_MANIFEST.md) |
 
-## 3. Rebuild the derived study inputs
-
-```bash
-python -I analysis/cpd/p1b_prepare.py     # writes analysis/cpd/derived/ and out/p1b_manifest.json
-```
-`p1b_manifest.json` records `p1_audit_sha256` and the eVTOL/ROAD derived-input hashes. The H3 station
-inputs are inventoried in `analysis/cpd/out/h3_input_inventory_attempt_1.json`
-(`fixtures` / `label` / `shifts`).
-
-> The derived `*_test/` partitions are single-use held-out material. A public reader rebuilds only the
-> DEV partitions; the TEST endpoints are already committed in `results/`.
-
-## 4. Build one input-hash manifest
-
-```bash
-python -I paper/cpd/deposit/recipes/make_input_hashes.py > hashes/INPUT_HASHES.sha256
-```
-Aggregates `p1_audit.json`, `p1b_manifest.json`, `h3_input_inventory_attempt_1.json`, and the frozen
-`*.sha256` files into one list. A reader regenerates it after steps 2–3 and diffs against the shipped
-copy; any difference means the fetched source or the rebuild drifted.
-
-## 5. Assemble the public bundle
-
-```bash
-python -I paper/cpd/deposit/recipes/build_bundle.py --out ../cpd-archive
-```
-Copies the git-tracked CPD artifacts into the archive layout (`code/ configs/ protocols/ ledgers/
-results/ hashes/ briefs/ recipes/`), excluding sealed, `_test`, `derived`, `external`, and PDF paths.
-Review `--out`'s `MANIFEST.txt`, drop the `.zenodo.json`/`LICENSE`/`LICENSE-DATA` in, then push that
-directory to the public archive repo and cut the release (see `../DEPOSIT_METHOD.md`).
+The source links and recorded checksums document provenance. This archive does not include a downloader, the companion simulation model, a combined calibration file or an end-to-end raw-data workflow. The historical `build_bundle.py` is a maintainer utility for the original study repository. It is not part of the archive rebuild.

@@ -1,0 +1,33 @@
+"""SwapGuard publication schematic. See _diagram.py for dimensions."""
+from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _diagram import Diagram, INK, BLUE, TEAL, RED, LINE, SOFT
+
+d = Diagram(68)
+d.arrow([(157, 18), (157, 5), (23, 5), (23, 18)], TEAL)
+d.label(90, 2.3, "Verified decision returns to the station", TEAL, 8.1, True)
+d.arrow([(131, 37.5), (135.5, 37.5), (135.5, 11.5), (31, 11.5), (31, 18)])
+d.label(71, 9, "Eligible actions", INK, 7.7)
+d.box(1, 18, 37, 27, "Station", "Events and readings", LINE, "#f6f8fa")
+d.box(47, 18, 39, 12, "D1   Physical checks", "Per-pack consistency")
+d.box(47, 35, 39, 12, "D2   Message checks", "Provenance and timing")
+d.arrow([(38, 31.5), (42.5, 31.5), (42.5, 24), (47, 24)])
+d.arrow([(42.5, 31.5), (42.5, 41), (47, 41)])
+d.arrow([(86, 24), (95, 24)])
+d.arrow([(86, 41), (90.5, 41), (90.5, 24), (95, 24)])
+d.box(95, 18, 36, 12, "D3   Diagnosis", "Rule, RL, or LLM")
+d.arrow([(113, 30), (113, 35)])
+d.box(95, 35, 36, 12, "D4   Response", "Action or request")
+d.box(140, 35, 41, 12, "Independent read", "Temperature and SOC", TEAL, "#ecf7f5")
+d.arrow([(131, 41), (140, 41)], TEAL)
+d.box(140, 18, 41, 12, "D5   Verification", "Restore, substitute or hold", TEAL, "#ecf7f5")
+d.arrow([(160.5, 35), (160.5, 30)], TEAL)
+d.box(1, 54, 37, 12, "Station journal", "Events and actions", LINE, "#f6f8fa")
+d.arrow([(19.5, 45), (19.5, 54)])
+d.box(47, 54, 84, 12, "D6   Journal verification", "Compare the recorded prefix with an external receipt")
+d.arrow([(38, 60), (47, 60)])
+d.arrow([(66.5, 54), (66.5, 47)])
+d.box(140, 54, 41, 12, "External service", "Retained receipts", TEAL, "#ecf7f5")
+d.arrow([(131, 60), (140, 60)], TEAL, both=True)
+d.save("fig_loop")

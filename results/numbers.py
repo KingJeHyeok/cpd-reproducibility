@@ -1,16 +1,16 @@
-"""Build the paper ledger from committed aggregates. No experiment entry points."""
+"""Rebuild the paper ledger offline using the aggregate records in this archive."""
 
 import hashlib
 import json
 import math
 import re
-import subprocess
 from functools import lru_cache
 from pathlib import Path
 
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent.parent
+ROOT = HERE.parent
+INPUTS = json.loads((ROOT / "hashes/ledger_inputs.json").read_text(encoding="utf-8"))
 CPD = "analysis/cpd/"
 SNAPSHOT = "55dd403a3d2ffd7d35675befffbcdf82919e81f3"
 # Post-snapshot frozen commit holding the exploratory H1 white-box aggregates only.
@@ -38,7 +38,20 @@ H3_SCENARIO_METRICS = {
 
 @lru_cache(maxsize=None)
 def blob(path, revision=SNAPSHOT):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    """Resolve provenance IDs locally and verify the exact bytes used for each value."""
+    row = INPUTS[f"{revision}:{path}"]
+    source = (ROOT / row["file"]).resolve()
+    source.relative_to(ROOT)
+    data = source.read_bytes()
+    # Windows Git checkouts can convert LF to CRLF. Accept only the pinned digest.
+    for candidate in (data, data.replace(b"\r\n", b"\n")):
+        if "first_events" in row:
+            # Earlier results commits refer to prefixes of the append-only run log.
+            events = candidate.splitlines(keepends=True)
+            candidate = b"".join(events[:row["first_events"]])
+        if hashlib.sha256(candidate).hexdigest() == row["sha256"]:
+            return candidate
+    raise ValueError(f"SHA-256 mismatch for {row['file']} at {revision}")
 
 
 @lru_cache(maxsize=None)

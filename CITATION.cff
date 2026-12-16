@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this archive, please cite it as below."
-title: "Reproducibility archive for \"Closed-Loop Cyber-Physical Defense With Per-Pack Physical Consistency and Response Verification for Remotely Operated UAV Battery Swap Stations\""
+title: "Reproducibility archive for \"SwapGuard: Closed-Loop Defense Against False Telemetry in UAV Battery Swap Stations\""
 type: software
 authors:
   - family-names: "Ahn"
@@ -22,5 +22,6 @@ authors:
     affiliation: "Kumoh National Institute of Technology"
     orcid: "https://orcid.org/0000-0001-6885-5185"
 license: MIT
-version: v1.0.0
+version: v1.0.4
 date-released: "2026-12-16"
+repository-code: "https://github.com/KingJeHyeok/cpd-reproducibility"

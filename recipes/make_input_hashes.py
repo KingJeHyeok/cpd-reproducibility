@@ -1,29 +1,17 @@
-"""Aggregate every recorded input hash into one manifest.
+"""Collect checksums from the archived inventories and configuration files.
 
-Run from the repository root with the isolated interpreter:
-
-    python -I paper/cpd/deposit/recipes/make_input_hashes.py > hashes/INPUT_HASHES.sha256
-
-It does not hash anything itself; it collects the checksums the frozen preparation scripts already
-recorded, so the list stays bit-identical to what the paper used:
-
-  * analysis/cpd/out/p1_audit.json              (source-file publisher MD5/SHA-256 + inventory)
-  * analysis/cpd/out/p1b_manifest.json          (p1_audit_sha256 + eVTOL/ROAD derived-input hashes)
-  * analysis/cpd/out/h3_input_inventory_attempt_1.json  (H3 station fixtures/label/shifts)
-  * analysis/cpd/frozen/*.sha256                (frozen H3 configuration hashes, passed through)
-
-Each emitted line is "<hash>  <source-json>::<json-path-or-label>" so a reader can see where every
-checksum came from. ⟨AUTHOR⟩ Open the output once and confirm it covers every input you intend to
-pin; the recursive collector finds hash-shaped values but cannot know which keys you consider inputs.
+From the archive root run python -I recipes/make_input_hashes.py.
+The output includes hash-shaped values already recorded in those files.
+It does not recompute digests of the original datasets.
 """
 import json
 import re
 import sys
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[4]          # paper/cpd/deposit/recipes -> repo root
-OUT = REPO / "analysis" / "cpd" / "out"
-FROZEN = REPO / "analysis" / "cpd" / "frozen"
+REPO = Path(__file__).resolve().parents[1]
+OUT = REPO / "results" / "out"
+FROZEN = REPO / "configs" / "frozen"
 
 HEX = re.compile(r"^[0-9a-fA-F]{32}$|^[0-9a-fA-F]{40}$|^[0-9a-fA-F]{64}$")
 HASH_KEYS = {"sha256", "sha_256", "sha", "md5", "checksum", "digest", "hash", "p1_audit_sha256"}

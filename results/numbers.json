@@ -4721,6 +4721,20 @@
     "source": "analysis/cpd/out/h1_test_results.json#/test/No retrieval/macro_tpr_at_severity_0.5/0.05",
     "status": "pre-specified secondary"
   },
+  "h1.primary.per_cell.d1.tpr_max": {
+    "value": 0.7386489479512736,
+    "display": "73.86%",
+    "source": "analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH17/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH22/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH24/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH25/B1/difference",
+    "status": "exploratory",
+    "formula": "max of per-cell D1 minus B1 macro TPR (B1 scores zero)"
+  },
+  "h1.primary.per_cell.d1.tpr_min": {
+    "value": 0.5859213250517598,
+    "display": "58.59%",
+    "source": "analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH17/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH22/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH24/B1/difference + analysis/cpd/out/h1_test_primary.json#/primary/per_cell/VAH25/B1/difference",
+    "status": "exploratory",
+    "formula": "min of per-cell D1 minus B1 macro TPR (B1 scores zero)"
+  },
   "h1.protocol.bootstrap_replicates": {
     "value": 10000,
     "display": "10,000",

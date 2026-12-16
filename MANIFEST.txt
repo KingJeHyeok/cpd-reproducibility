@@ -1,7 +1,7 @@
-# destination <- repository source (git-tracked only)
-# 298 files copied, 37 excluded (sealed/test/derived/external/pdf)
-# ⟨AUTHOR⟩ review this mapping, then add LICENSE, LICENSE-DATA, .zenodo.json, and the
-# deposit/*.md docs at the bundle root before pushing. See ../DEPOSIT_METHOD.md.
+# Paths in the public archive and corresponding paths in the study repository.
+# Three omitted development dumps are listed in LARGE_FILES.sha256.
+# The archive edition of numbers.py uses local paths. The rendered ledger is unchanged.
+# The figure scripts and archive-specific verification files are described in README.md.
 
 briefs/h1_adaptive_findings.md	<-  analysis/cpd/h1_adaptive_findings.md
 briefs/h1_adaptive_plan.md	<-  analysis/cpd/h1_adaptive_plan.md
@@ -11,8 +11,6 @@ briefs/h3_adaptive_development.md	<-  analysis/cpd/h3_adaptive_development.md
 briefs/h3_defender_dev.md	<-  analysis/cpd/h3_defender_dev.md
 briefs/h3_defender_round3_dev.md	<-  analysis/cpd/h3_defender_round3_dev.md
 briefs/h3_defender_round4_dev.md	<-  analysis/cpd/h3_defender_round4_dev.md
-briefs/out/h3_defender_round3_dev.json	<-  analysis/cpd/out/h3_defender_round3_dev.json
-briefs/out/h3_defender_round4_dev.json	<-  analysis/cpd/out/h3_defender_round4_dev.json
 briefs/redteam_h1/README_dev.md	<-  analysis/cpd/redteam_h1/README_dev.md
 briefs/redteam_h1/attacks_dev.py	<-  analysis/cpd/redteam_h1/attacks_dev.py
 briefs/redteam_h1/split_manifest.json	<-  analysis/cpd/redteam_h1/split_manifest.json
@@ -246,7 +244,6 @@ results/out/h3_adaptive_rounds/round02.json	<-  analysis/cpd/out/h3_adaptive_rou
 results/out/h3_adaptive_rounds/round03.json	<-  analysis/cpd/out/h3_adaptive_rounds/round03.json
 results/out/h3_adaptive_rounds/round04.json	<-  analysis/cpd/out/h3_adaptive_rounds/round04.json
 results/out/h3_d3_selection.json	<-  analysis/cpd/out/h3_d3_selection.json
-results/out/h3_defender_dev.json	<-  analysis/cpd/out/h3_defender_dev.json
 results/out/h3_dev_sweep.json	<-  analysis/cpd/out/h3_dev_sweep.json
 results/out/h3_input_inventory_attempt_1.json	<-  analysis/cpd/out/h3_input_inventory_attempt_1.json
 results/out/h3_llm_compile.jsonl	<-  analysis/cpd/out/h3_llm_compile.jsonl

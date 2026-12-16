@@ -1,0 +1,3 @@
+results/numbers.* text eol=lf
+hashes/outputs.sha256 text eol=lf
+hashes/ledger_inputs.json text eol=lf
