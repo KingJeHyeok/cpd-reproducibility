@@ -1,0 +1,27 @@
+Data licence for this archive's non-code records
+================================================
+
+The non-code records in this archive — the frozen configurations (configs/),
+protocols (protocols/), single-use TEST ledgers (ledgers/), result JSONs and
+reports (results/), input-hash lists (hashes/), and attacker briefs (briefs/) —
+are released under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0).
+
+  Full text:  https://creativecommons.org/licenses/by/4.0/legalcode
+  Summary:    https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt these records for any purpose, provided you give
+appropriate credit, link to the licence, and indicate changes.
+
+This file does NOT apply to:
+
+  * the CODE in this archive, which is under the MIT License (see LICENSE); or
+  * the SOURCE DATASETS, which are not redistributed here and carry their own
+    licences (CC BY 4.0, and for the inherited station calibration CC BY-SA 4.0
+    and CC BY-NC-SA 4.0). Fetch them from their original DOIs and honour each
+    source's terms. See LICENSE_MANIFEST.md for the full per-source map and the
+    ShareAlike / NonCommercial resolution.
+
+Attribution for the records:
+  J. H. Ahn, J.-H. Baek, H.-K. Yang, and J.-M. Lee, Kumoh National Institute of
+  Technology, 2026.

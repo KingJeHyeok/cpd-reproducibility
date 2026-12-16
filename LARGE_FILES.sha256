@@ -1,0 +1,8 @@
+# Large DEV defender dumps excluded from the GitHub repo (exceed GitHub's 100 MB/file limit).
+# They are DEV-only diagnostic dumps, not reported results; regenerate with the h3 defender dev
+# scripts (analysis/cpd/h3_defender_dev_run.py / h3_defender_dev_report.py). To archive them
+# anyway, upload these files directly to the Zenodo record (Zenodo allows up to 50 GB).
+# <sha256>  <size-bytes>  <path-in-full-audit-tree>
+521599e3fcd9f8071e8de930294c699ef6d5d6d614e8a3395c63099e47fa15ad  116185687  results/out/h3_defender_dev.json
+1714f9baf9cc4c7aab16611e0018fdd194b84795f132ae8acef962e9e4a99aab  107800662  briefs/out/h3_defender_round3_dev.json
+21b4810ef7f0965d77677f1af1e8bc6e5bafd7d5659a1e35ea947fec1874cfcb  128752608  briefs/out/h3_defender_round4_dev.json

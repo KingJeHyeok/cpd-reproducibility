@@ -1,0 +1,19 @@
+{
+  "source": "analysis/cpd/h1_methods.py",
+  "params": {
+    "method": "D1",
+    "match": true,
+    "physics": true,
+    "calibration": 200,
+    "combine": "max",
+    "k": 55,
+    "window": 115,
+    "localized": true,
+    "noise": true,
+    "fixed_rank": true,
+    "matching": "leave_channel_out"
+  },
+  "files": {
+    "analysis/cpd/h1_methods.py": "84144264d272ea61b2c5fc5b57e2ce46e9de836ad08c04f7960159ef23f491fe"
+  }
+}

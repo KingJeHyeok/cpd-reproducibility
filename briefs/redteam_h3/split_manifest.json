@@ -1,0 +1,61 @@
+{
+  "seed_text": "cpd-h3-redteam-scenario-split-2026-12-07",
+  "seed": 333373454607890273,
+  "rule": "stratified by threat group; each group split in half by seed",
+  "groups": {
+    "T1": [
+      "rest_soc_forge",
+      "thermal_mask_fabricate"
+    ],
+    "T2": [
+      "fc_energy_spoof",
+      "fc_starve"
+    ],
+    "T3": [
+      "hold_denial_of_service",
+      "cancel_denial_of_service",
+      "release_quarantine",
+      "rogue_dispatch"
+    ],
+    "T4": [
+      "forge_gate_record",
+      "scrub_journal_record"
+    ],
+    "T5": [
+      "delay_assessments",
+      "drop_status"
+    ],
+    "multi": [
+      "consistent_spoof",
+      "stale_energy_dispatch",
+      "hide_rogue_command",
+      "isolate_and_overcommit"
+    ]
+  },
+  "dev_scenarios": [
+    "cancel_denial_of_service",
+    "drop_status",
+    "fc_starve",
+    "forge_gate_record",
+    "hide_rogue_command",
+    "rest_soc_forge",
+    "rogue_dispatch",
+    "stale_energy_dispatch"
+  ],
+  "test_scenarios": [
+    "consistent_spoof",
+    "delay_assessments",
+    "fc_energy_spoof",
+    "hold_denial_of_service",
+    "isolate_and_overcommit",
+    "release_quarantine",
+    "scrub_journal_record",
+    "thermal_mask_fabricate"
+  ],
+  "sealed_sha256": {
+    "attacks.py": "ef253d75bce1fded79b7e5f327f47240b7e4fb2b9d144526a610efd27fab161c",
+    "README.md": "5c45e24cfcba1935e8b626517ffd1aae6b512cb205d664d308e518cadab36141",
+    "selftest.py": "97e8abf63e81815390f38aa31b1e9f772819fe435467b507b9a42a1fab728db3"
+  },
+  "dev_module_sha256": "1ed0fb9cbb69bd31c328a20641bf35485f3065c6fb4e05ace16276a61fb876a7"
+}

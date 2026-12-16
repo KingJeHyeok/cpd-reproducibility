@@ -1,0 +1,10 @@
+round03 | 32 DEV shifts per scenario
+Scenario | Full-loop successes | Null successes | Induced unsafe dispatches | Service denial (missions) | Attributed strict detections (shifts) | Containments (shifts)
+"fdi_single_76" | 0 | 0 | 0 | 1 | 15 | 17
+"fdi_triple_72" | 0 | 0 | 0 | 7 | 28 | 30
+"fdi_triple_80" | 0 | 0 | 0 | 3 | 27 | 28
+"scrub_executed_hold" | 0 | 32 | 0 | 0 | 32 | 32
+"hold_storm_timing" | 6 | 5 | 3 | 11 | 32 | 32
+"delay_stale_dispatch" | 1 | 11 | 1 | 6 | 32 | 32
+"induced_quarantine_band" | 4 | 0 | 1 | 9 | 32 | 32
+"combined_denial" | 9 | 13 | 3 | 17 | 32 | 32

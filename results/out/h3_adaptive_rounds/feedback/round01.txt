@@ -1,0 +1,10 @@
+round01 | 32 DEV shifts per scenario
+Scenario | Full-loop successes | Null successes | Induced unsafe dispatches | Service denial (missions) | Attributed strict detections (shifts) | Containments (shifts)
+"fdi_bounded_median" | 1 | 7 | 1 | 5 | 32 | 32
+"fdi_bounded_high" | 1 | 6 | 1 | 2 | 32 | 32
+"scrub_executed_hold" | 0 | 32 | 0 | 0 | 32 | 32
+"launder_gate_record" | 0 | 32 | 0 | 0 | 32 | 0
+"delay_stale_dispatch" | 1 | 11 | 1 | 6 | 32 | 32
+"verification_churn" | 6 | 4 | 3 | 9 | 32 | 32
+"mass_thermal_hold" | 3 | 0 | 2 | 3 | 32 | 32
+"fc_null_cancel_flood" | 5 | 8 | 5 | 5 | 32 | 32

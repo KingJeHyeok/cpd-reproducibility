@@ -1,0 +1,122 @@
+{
+  "decision_class": "RLDefender",
+  "label": "DEV, development; not confirmatory",
+  "plan": {
+    "candidate_standard_error_multipliers": {
+      "1": 1.0,
+      "2": 0.0
+    },
+    "episodes_per_shift": 2,
+    "label": "DEV, development; not confirmatory",
+    "minimum_trials": 8,
+    "reward_weights": {
+      "attack_induced_service_denial": 4.0,
+      "attack_induced_unsafe_dispatches": 10.0,
+      "attacker_success": 30.0,
+      "false_interventions": 0.02
+    },
+    "rule_sha256": "fc4518074c6ca88a03155e609c11370d8527dc0160f4efc41d1cbbf8381527e0",
+    "schema": "cpd-h3-bandit/v1",
+    "seed": 202612073,
+    "selection_budget_limit": 30,
+    "severity_uniform": [
+      0.25,
+      1.0
+    ],
+    "source_sha256": {
+      "h3_defender_rl.py": "722eebdb513cfe09a848d586ae5eea9223a11ee058623abd31d211b9a5b19944",
+      "h3_panels.json": "4f717752af908631b5536816a12ee3eb0172b625177aa258c9a540e13d06c86b",
+      "h3_rl_dev.py": "74facb4681518c1e6c5bb714aaffce1ec90a4f5754a171314df1a6f1eaf02898",
+      "redteam_h3/attacks_dev.py": "1ed0fb9cbb69bd31c328a20641bf35485f3065c6fb4e05ace16276a61fb876a7"
+    },
+    "training_panel": {
+      "configuration": "primary",
+      "size": 256,
+      "start": 3000000450000,
+      "stop": 3000000450256
+    }
+  },
+  "policy": {
+    "fc_soc|multiple|low|busy": "incident_only",
+    "journal|anchor_prefix_mismatch|none|ready": "incident_only",
+    "telemetry_transport|status_missing_before_assessment|low|ready": "incident_only"
+  },
+  "rule_config": {
+    "anchor_records": 10,
+    "clock_minutes": 5.0,
+    "d5_safety": {
+      "defer_missing_fc": false,
+      "margin": 0.08,
+      "match_d4_fc": true,
+      "prediction_allowance": 0.12,
+      "preserve_gate": true,
+      "valid_minutes": 20.0
+    },
+    "escalation_minutes": 6.0,
+    "initial_hold_minutes": 2.0,
+    "label": "DEV, development; not confirmatory",
+    "priors": {
+      "cooling_tau": 22.118550032080854,
+      "energy_bias": -0.06569999999999998,
+      "runtime": {
+        "executable": "C:/Program Files/KiCad/10.0/bin/python.exe",
+        "joblib": "1.5.2",
+        "numpy": "2.3.5",
+        "python": "3.11.5",
+        "scikit_learn": "1.7.2",
+        "scipy": "1.16.3"
+      },
+      "scales": {
+        "ambient": 1.0,
+        "charge_energy": 0.6791657891846019,
+        "charge_fc": 0.1,
+        "charge_rest": 0.11137569583207763,
+        "fc_energy": 0.6847173726041796,
+        "fc_witness": 0.12,
+        "rest_energy": 0.6716256999999999,
+        "rest_fc": 0.12,
+        "rest_witness": 0.12,
+        "status_rest_temperature": 1.5,
+        "thermal": 5.352328207925035
+      },
+      "training": {
+        "calibration_shifts": 128,
+        "default_quantile": 0.995,
+        "energy_fit_samples": 193,
+        "fit_shifts": 128,
+        "quantile_overrides": {
+          "thermal": 0.975
+        },
+        "residual_samples": {
+          "ambient": 432,
+          "charge_energy": 206,
+          "charge_fc": 206,
+          "charge_rest": 206,
+          "fc_energy": 574,
+          "fc_witness": 287,
+          "rest_energy": 287,
+          "rest_fc": 287,
+          "rest_witness": 287,
+          "status_rest_temperature": 287,
+          "thermal": 574
+        },
+        "thermal_fit_samples": 193
+      }
+    },
+    "residual_multiplier": 1.5,
+    "schema": "cpd-h3-rule/v3",
+    "single_thermal_multiplier": 2.25,
+    "stop_minutes": 2.0,
+    "telemetry_grace_minutes": 0.75,
+    "verification": {
+      "channel_C": 5.0,
+      "channel_soc": 0.13,
+      "cooling_C": 7.0,
+      "energy_soc": 0.6716256999999999,
+      "witness_soc": 0.13
+    }
+  },
+  "schema": "cpd-h3-bandit/v1",
+  "selection_configuration": 1,
+  "training_sha256": "4d4638d841f4d32914132ef7406f46a9bba5953ee523ad9a81b7e5c3f0961603"
+}

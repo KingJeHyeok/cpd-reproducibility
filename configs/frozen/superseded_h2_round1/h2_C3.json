@@ -1,0 +1,15 @@
+{
+  "params": {
+    "method": "C3",
+    "features": "payload",
+    "trees": 64,
+    "sample_size": 128,
+    "seed": 2026120603,
+    "model_path": "analysis/cpd/frozen/h2_C3_model.json.gz"
+  },
+  "source": "analysis/cpd/h2_methods.py",
+  "files": {
+    "analysis/cpd/h2_methods.py": "e83d26fd80ab2e7593bc76641723c984072b352b3a5684a40551c000645a9787",
+    "analysis/cpd/frozen/h2_C3_model.json.gz": "50121d8f34fc27cd8350e55fbf8c327cf01a17cc5c2dfe69536df246dca4f06e"
+  }
+}

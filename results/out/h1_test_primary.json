@@ -1,0 +1,504 @@
+{
+  "frozen_commit": "0fb278b3b8c6234fa7aa7edb4723a8ccd6cdf8ae",
+  "primary": {
+    "comparisons": {
+      "B2": {
+        "difference": 0.09602736122073138,
+        "interval_95": [
+          0.08234675085503815,
+          0.10970797158642463
+        ],
+        "holm_adjusted_p": 0.0004999500049995,
+        "holm_adjusted_lower_95": 0.0847145488029466
+      },
+      "B3": {
+        "difference": 0.17179689555380162,
+        "interval_95": [
+          0.15364377795317022,
+          0.18995001315443302
+        ],
+        "holm_adjusted_p": 0.0004999500049995,
+        "holm_adjusted_lower_95": 0.0847145488029466
+      },
+      "B3c": {
+        "difference": 0.16390423572744015,
+        "interval_95": [
+          0.14601420678768745,
+          0.18153117600631413
+        ],
+        "holm_adjusted_p": 0.0004999500049995,
+        "holm_adjusted_lower_95": 0.0847145488029466
+      },
+      "B4": {
+        "difference": 0.5393317548013681,
+        "interval_95": [
+          0.5238095238095238,
+          0.5553801631149697
+        ],
+        "holm_adjusted_p": 0.0004999500049995,
+        "holm_adjusted_lower_95": 0.0847145488029466
+      },
+      "B5": {
+        "difference": 0.6266771902131019,
+        "interval_95": [
+          0.6119442252038938,
+          0.6408839779005524
+        ],
+        "holm_adjusted_p": 0.0004999500049995,
+        "holm_adjusted_lower_95": 0.0847145488029466
+      }
+    },
+    "supported": true,
+    "clean_fpr": 0.007366482504604052,
+    "fpr_cap_passed": true,
+    "per_cell": {
+      "VAH17": {
+        "B1": {
+          "difference": 0.5868131868131867,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.03296703296703297,
+          "direction": 1
+        },
+        "B3": {
+          "difference": 0.21758241758241756,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.1912087912087912,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.48131868131868133,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.5835164835164834,
+          "direction": 1
+        }
+      },
+      "VAH22": {
+        "B1": {
+          "difference": 0.5859213250517598,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.35817805383022777,
+          "direction": 1
+        },
+        "B3": {
+          "difference": 0.18322981366459626,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.17080745341614906,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.546583850931677,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.5745341614906831,
+          "direction": 1
+        }
+      },
+      "VAH24": {
+        "B1": {
+          "difference": 0.7386489479512736,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.04540420819490587,
+          "direction": 1
+        },
+        "B3": {
+          "difference": 0.17386489479512734,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.1805094130675526,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.5636766334440753,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.7386489479512736,
+          "direction": 1
+        }
+      },
+      "VAH25": {
+        "B1": {
+          "difference": 0.6389432485322896,
+          "direction": 1
+        },
+        "B2": {
+          "difference": -0.050880626223091974,
+          "direction": -1
+        },
+        "B3": {
+          "difference": 0.11839530332681017,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.11839530332681017,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.5626223091976517,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.6154598825831703,
+          "direction": 1
+        }
+      }
+    },
+    "per_family": {
+      "bias_voltage_up": {
+        "B1": {
+          "difference": 0.24677716390423574,
+          "direction": 1
+        },
+        "B2": {
+          "difference": -0.001841620626151013,
+          "direction": -1
+        },
+        "B3": {
+          "difference": -0.5101289134438306,
+          "direction": -1
+        },
+        "B3c": {
+          "difference": -0.576427255985267,
+          "direction": -1
+        },
+        "B4": {
+          "difference": 0.23388581952117865,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.2302025782688766,
+          "direction": 1
+        }
+      },
+      "coordinated_hide_heating": {
+        "B1": {
+          "difference": 1.0,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.0,
+          "direction": 0
+        },
+        "B3": {
+          "difference": 0.0,
+          "direction": 0
+        },
+        "B3c": {
+          "difference": 0.0,
+          "direction": 0
+        },
+        "B4": {
+          "difference": 0.5230202578268877,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.990791896869245,
+          "direction": 1
+        }
+      },
+      "current_gain_scale": {
+        "B1": {
+          "difference": 0.8895027624309392,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.07918968692449356,
+          "direction": 1
+        },
+        "B3": {
+          "difference": 0.8232044198895028,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.8471454880294659,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.8453038674033149,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.8858195211786372,
+          "direction": 1
+        }
+      },
+      "relaxation_curve_imitation": {
+        "B1": {
+          "difference": 0.8987108655616943,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.21178637200736647,
+          "direction": 1
+        },
+        "B3": {
+          "difference": 0.09576427255985268,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.0847145488029466,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.7918968692449355,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.8876611418047882,
+          "direction": 1
+        }
+      },
+      "slow_drift_voltage_rest": {
+        "B1": {
+          "difference": 0.5340699815837937,
+          "direction": 1
+        },
+        "B2": {
+          "difference": -0.0423572744014733,
+          "direction": -1
+        },
+        "B3": {
+          "difference": 0.5267034990791897,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.5303867403314917,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.5211786372007366,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.5193370165745856,
+          "direction": 1
+        }
+      },
+      "stuck_temperature": {
+        "B1": {
+          "difference": 0.07918968692449356,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.06445672191528545,
+          "direction": 1
+        },
+        "B3": {
+          "difference": -0.20626151012891344,
+          "direction": -1
+        },
+        "B3c": {
+          "difference": -0.19889502762430938,
+          "direction": -1
+        },
+        "B4": {
+          "difference": 0.06261510128913444,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.0718232044198895,
+          "direction": 1
+        }
+      },
+      "voltage_sag_injection": {
+        "B1": {
+          "difference": 0.8084714548802947,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.36095764272559855,
+          "direction": 1
+        },
+        "B3": {
+          "difference": 0.4732965009208103,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.4604051565377532,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.7974217311233885,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.8011049723756906,
+          "direction": 1
+        }
+      }
+    },
+    "per_channel": {
+      "V/I": {
+        "B1": {
+          "difference": 0.7295887047268262,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.10128913443830571,
+          "direction": 1
+        },
+        "B3": {
+          "difference": 0.23480662983425415,
+          "direction": 1
+        },
+        "B3c": {
+          "difference": 0.2243707796193984,
+          "direction": 1
+        },
+        "B4": {
+          "difference": 0.6187845303867402,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.7191528545119704,
+          "direction": 1
+        }
+      },
+      "T": {
+        "B1": {
+          "difference": 0.5395948434622467,
+          "direction": 1
+        },
+        "B2": {
+          "difference": 0.03222836095764273,
+          "direction": 1
+        },
+        "B3": {
+          "difference": -0.10313075506445672,
+          "direction": -1
+        },
+        "B3c": {
+          "difference": -0.09944751381215469,
+          "direction": -1
+        },
+        "B4": {
+          "difference": 0.2928176795580111,
+          "direction": 1
+        },
+        "B5": {
+          "difference": 0.5313075506445673,
+          "direction": 1
+        }
+      }
+    },
+    "sign_counts": {
+      "cell": {
+        "B1": {
+          "positive": 4,
+          "zero": 0,
+          "negative": 0
+        },
+        "B2": {
+          "positive": 3,
+          "zero": 0,
+          "negative": 1
+        },
+        "B3": {
+          "positive": 4,
+          "zero": 0,
+          "negative": 0
+        },
+        "B3c": {
+          "positive": 4,
+          "zero": 0,
+          "negative": 0
+        },
+        "B4": {
+          "positive": 4,
+          "zero": 0,
+          "negative": 0
+        },
+        "B5": {
+          "positive": 4,
+          "zero": 0,
+          "negative": 0
+        }
+      },
+      "family": {
+        "B1": {
+          "positive": 7,
+          "zero": 0,
+          "negative": 0
+        },
+        "B2": {
+          "positive": 4,
+          "zero": 1,
+          "negative": 2
+        },
+        "B3": {
+          "positive": 4,
+          "zero": 1,
+          "negative": 2
+        },
+        "B3c": {
+          "positive": 4,
+          "zero": 1,
+          "negative": 2
+        },
+        "B4": {
+          "positive": 7,
+          "zero": 0,
+          "negative": 0
+        },
+        "B5": {
+          "positive": 7,
+          "zero": 0,
+          "negative": 0
+        }
+      },
+      "channel": {
+        "B1": {
+          "positive": 2,
+          "zero": 0,
+          "negative": 0
+        },
+        "B2": {
+          "positive": 2,
+          "zero": 0,
+          "negative": 0
+        },
+        "B3": {
+          "positive": 1,
+          "zero": 0,
+          "negative": 1
+        },
+        "B3c": {
+          "positive": 1,
+          "zero": 0,
+          "negative": 1
+        },
+        "B4": {
+          "positive": 2,
+          "zero": 0,
+          "negative": 0
+        },
+        "B5": {
+          "positive": 2,
+          "zero": 0,
+          "negative": 0
+        }
+      }
+    },
+    "fpr_matched_sign_agreement": {
+      "B2": true,
+      "B3": true,
+      "B3c": true,
+      "B4": true,
+      "B5": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "anchor_records": 10,
+  "clock_minutes": 5.0,
+  "components": {
+    "d1": true,
+    "d2": true,
+    "d5": false,
+    "d6": true
+  },
+  "d5_safety": {
+    "defer_missing_fc": false,
+    "margin": 0.08,
+    "match_d4_fc": true,
+    "prediction_allowance": 0.12,
+    "preserve_gate": true,
+    "valid_minutes": 20.0
+  },
+  "decision_class": "RuleDefender",
+  "escalation_minutes": 6.0,
+  "initial_hold_minutes": 2.0,
+  "label": "DEV, development; not confirmatory",
+  "physics_only_anchor_mask": false,
+  "priors": {
+    "cooling_tau": 22.118550032080854,
+    "energy_bias": -0.06569999999999998,
+    "runtime": {
+      "executable": "C:/Program Files/KiCad/10.0/bin/python.exe",
+      "joblib": "1.5.2",
+      "numpy": "2.3.5",
+      "python": "3.11.5",
+      "scikit_learn": "1.7.2",
+      "scipy": "1.16.3"
+    },
+    "scales": {
+      "ambient": 1.0,
+      "charge_energy": 0.6791657891846019,
+      "charge_fc": 0.1,
+      "charge_rest": 0.11137569583207763,
+      "fc_energy": 0.6847173726041796,
+      "fc_witness": 0.12,
+      "rest_energy": 0.6716256999999999,
+      "rest_fc": 0.12,
+      "rest_witness": 0.12,
+      "status_rest_temperature": 1.5,
+      "thermal": 5.352328207925035
+    },
+    "training": {
+      "calibration_shifts": 128,
+      "default_quantile": 0.995,
+      "energy_fit_samples": 193,
+      "fit_shifts": 128,
+      "quantile_overrides": {
+        "thermal": 0.975
+      },
+      "residual_samples": {
+        "ambient": 432,
+        "charge_energy": 206,
+        "charge_fc": 206,
+        "charge_rest": 206,
+        "fc_energy": 574,
+        "fc_witness": 287,
+        "rest_energy": 287,
+        "rest_fc": 287,
+        "rest_witness": 287,
+        "status_rest_temperature": 287,
+        "thermal": 574
+      },
+      "thermal_fit_samples": 193
+    }
+  },
+  "residual_multiplier": 1.5,
+  "schema": "cpd-h3-rule/v3",
+  "single_thermal_multiplier": 2.25,
+  "source_sha256": {
+    "h3_anchor.py": "73b4709ddf82f1e2b03ca4cb57d7b36ca5f8503f88f76c977110ac301857898c",
+    "h3_channel_replay.py": "24a25ca8bf71e03a98bb4e28a6c0c92fec91fa828ce9e63a25fdceb5b1e7430b",
+    "h3_defender_api.py": "8a010851a75b2f8522fc8b3003e9c3e01898f1441f0e2525943dfca7fdb655bb",
+    "h3_defender_dev_run.py": "ae072a22ee7b58904a33cb3c173f212288fb6bd03e25826ea4d79a2d3fb8021a",
+    "h3_defender_physics.py": "0d0dfba36177c1c882b3c9b8e5e9cc115137aaac0f7614adf5f3ad284e7144ee",
+    "h3_defender_rule.py": "fe4cd1bc1dd075d5b18ed0670e714c76be7639659d7daa1af117be45f8a5a3f6",
+    "h3_dev_sweep.py": "36e2670fd4de8668cf360894885c8477528a0dc97423028c5d7501051759f132",
+    "h3_outcomes.py": "d98d286dc671df35a9c118424d8a24cf1b39bb29dc95afda626d3a2b99205183",
+    "h3_supervision.py": "82166e175a79bdc2476262d1dae0fa52f6ba49f9c4838305625ec8224951170b"
+  },
+  "stop_minutes": 2.0,
+  "telemetry_grace_minutes": 0.75,
+  "verification": {
+    "channel_C": 5.0,
+    "channel_soc": 0.13,
+    "cooling_C": 7.0,
+    "energy_soc": 0.6716256999999999,
+    "witness_soc": 0.13
+  }
+}

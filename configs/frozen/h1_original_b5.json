@@ -1,0 +1,14 @@
+{
+  "source": "analysis/cpd/h1_methods.py",
+  "params": {
+    "method": "B5",
+    "sample_size": 64,
+    "trees": 64,
+    "seed": 2026120601,
+    "forest_artifact": "analysis/cpd/frozen/h1_b5_forest.json"
+  },
+  "files": {
+    "analysis/cpd/h1_methods.py": "84144264d272ea61b2c5fc5b57e2ce46e9de836ad08c04f7960159ef23f491fe",
+    "analysis/cpd/frozen/h1_b5_forest.json": "93bc8fec3092d343f11c1110d6e208bde245d0dd22201e8b9dab0098263e9e3f"
+  }
+}

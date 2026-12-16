@@ -1,0 +1,15 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "amendment": "[amendment, round 3, DEV only, TEST unopened]",
+  "reason": "Calibrate the physical and timing branches directly under a shared ambient budget.",
+  "params": {
+    "components": [
+      "P",
+      "C1"
+    ],
+    "alpha_bps": {
+      "P": 15,
+      "C1": 85
+    }
+  }
+}

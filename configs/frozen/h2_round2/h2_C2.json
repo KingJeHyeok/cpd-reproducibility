@@ -1,0 +1,15 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "params": {
+    "method": "C2",
+    "tail": 0.0,
+    "top": 1,
+    "rate_weight": 1.0,
+    "model_path": "analysis/cpd/frozen/h2_round2/h2_C2_model.json.gz"
+  },
+  "source": "analysis/cpd/h2_methods.py",
+  "files": {
+    "analysis/cpd/h2_methods.py": "e83d26fd80ab2e7593bc76641723c984072b352b3a5684a40551c000645a9787",
+    "analysis/cpd/frozen/h2_round2/h2_C2_model.json.gz": "d7f6d8a81f0cc61eec750152c7cfa6b14528dee583113f73591e8faffa35ec64"
+  }
+}

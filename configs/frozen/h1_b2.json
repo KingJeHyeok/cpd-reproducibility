@@ -1,0 +1,24 @@
+{
+  "source": "analysis/cpd/h1_methods.py",
+  "params": {
+    "method": "B2",
+    "fleet": true,
+    "match": true,
+    "physics": true,
+    "localized": true,
+    "noise": true,
+    "k": 40,
+    "window": 220,
+    "combine": "max",
+    "per_cell_calibration": {
+      "components": 400,
+      "missions": 600,
+      "component_tail": 0.5,
+      "mission_tail": 0.5
+    },
+    "fixed_rank": true
+  },
+  "files": {
+    "analysis/cpd/h1_methods.py": "84144264d272ea61b2c5fc5b57e2ce46e9de836ad08c04f7960159ef23f491fe"
+  }
+}

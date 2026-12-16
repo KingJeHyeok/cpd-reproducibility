@@ -1,0 +1,45 @@
+{
+  "seed_text": "cpd-h1-redteam-family-split-2026-12-06",
+  "seed": 4977565427544370787,
+  "rule": "stratified by goal; G3 2/2; G1 and G2 odd members on opposite sides by seed",
+  "dev_families": [
+    "cooling_curve_imitation",
+    "partial_cv_current_hold",
+    "replay_rest_healthy",
+    "stealth_voltage_noise",
+    "temp_elevation_injection",
+    "temp_suppress_bias",
+    "time_shift_charge"
+  ],
+  "test_families": [
+    "bias_voltage_up",
+    "coordinated_hide_heating",
+    "current_gain_scale",
+    "relaxation_curve_imitation",
+    "slow_drift_voltage_rest",
+    "stuck_temperature",
+    "voltage_sag_injection"
+  ],
+  "goals": {
+    "bias_voltage_up": "G3",
+    "temp_suppress_bias": "G1",
+    "slow_drift_voltage_rest": "G1",
+    "current_gain_scale": "G3",
+    "stuck_temperature": "G1",
+    "replay_rest_healthy": "G1",
+    "time_shift_charge": "G3",
+    "stealth_voltage_noise": "G2",
+    "coordinated_hide_heating": "G1",
+    "partial_cv_current_hold": "G3",
+    "cooling_curve_imitation": "G1",
+    "relaxation_curve_imitation": "G1",
+    "temp_elevation_injection": "G2",
+    "voltage_sag_injection": "G2"
+  },
+  "sealed_sha256": {
+    "attacks.py": "adac1af7145502576ab5acd29ac3643de4139a890721a24f14248c8182109370",
+    "README.md": "a67bcc5f441630d930123a715fbd4cd094fb4cf3e98ef1115dafa553e8d77291",
+    "selftest.py": "a927b0d42386987884c4697d3f80eee01693fd696f9fbdf10dd7b6b4522820e5"
+  },
+  "dev_module_sha256": "ea3b8dd89604e945d8f239b6ba0de56896587d848e7b290ce090d2f7a7f32ee3"
+}

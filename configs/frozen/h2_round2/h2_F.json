@@ -1,0 +1,12 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "amendment": "[amendment, pre-freeze review, DEV only, TEST unopened]",
+  "reason": "Measure the complementary physical and timing evidence at one ambient FPR.",
+  "params": {
+    "components": [
+      "P",
+      "C1"
+    ],
+    "bonferroni": 2
+  }
+}

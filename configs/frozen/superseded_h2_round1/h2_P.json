@@ -1,0 +1,21 @@
+{
+  "params": {
+    "method": "P",
+    "group_mode": "all_pairs",
+    "lags": [
+      0,
+      1,
+      5
+    ],
+    "alpha": 0.001,
+    "scale_q": 0.95,
+    "temporal_weight": 0.35,
+    "top": 1,
+    "model_path": "analysis/cpd/frozen/h2_P_model.json.gz"
+  },
+  "source": "analysis/cpd/h2_methods.py",
+  "files": {
+    "analysis/cpd/h2_methods.py": "e83d26fd80ab2e7593bc76641723c984072b352b3a5684a40551c000645a9787",
+    "analysis/cpd/frozen/h2_P_model.json.gz": "d7658a45ed9128706ef667990972c2148a96a36c2bc9374b620582e70d14e674"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "params": {
+    "method": "P",
+    "component": "full",
+    "continuous": {
+      "method": "P",
+      "group_mode": "all_pairs",
+      "lags": [
+        0,
+        1,
+        5
+      ],
+      "alpha": 0.001,
+      "scale_q": 0.95,
+      "temporal_weight": 0.35,
+      "top": 1
+    },
+    "minimum_gain": 0.55,
+    "cross_id_only": true,
+    "smoothing_alpha": 0.5,
+    "persistence": 3,
+    "fusion": "max",
+    "discrete_weight": 1.0,
+    "model_path": "analysis/cpd/frozen/h2_round2/h2_P_model.json.gz"
+  },
+  "source": "analysis/cpd/h2_round2_methods.py",
+  "files": {
+    "analysis/cpd/h2_round2_methods.py": "c54a0df535be482de76773296728ed0a0687b500d56855f1f10ec3970b286f74",
+    "analysis/cpd/frozen/h2_round2/h2_P_model.json.gz": "c6989d2eb9b3aaa912e6fecc7b87e368a5dbe71dfe95ab8e597c99a8f4ee1e72"
+  }
+}

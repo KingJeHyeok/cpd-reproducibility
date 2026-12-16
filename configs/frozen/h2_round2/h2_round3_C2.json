@@ -1,0 +1,19 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "amendment": "[amendment, round 3, DEV only, TEST unopened]",
+  "reason": "Repair calibration transfer and separate the per-signal reference from the threshold capture.",
+  "source": "analysis/cpd/h2_round3_methods.py",
+  "files": {
+    "analysis/cpd/h2_round3_methods.py": "efa972f733db9dd05474b5045ae7327f5f5b09fb0b6464074c7b35f045bbe5df",
+    "analysis/cpd/h2_methods.py": "e83d26fd80ab2e7593bc76641723c984072b352b3a5684a40551c000645a9787",
+    "analysis/cpd/h2_review_methods.py": "48e0dafabf070dd100f31f4dd6bac5fac1d0bd4a3879f174d9ed400f48b1799f",
+    "analysis/cpd/frozen/h2_round2/h2_round3_C2_model.json.gz": "7f4fe2ef1e4f8729c4aa2f313945ad9a1f5d3aed0a206ad454c3e056b4984410"
+  },
+  "params": {
+    "method": "C2",
+    "tail": 0.0,
+    "top": 1,
+    "rate_weight": 1.0,
+    "model_path": "analysis/cpd/frozen/h2_round2/h2_round3_C2_model.json.gz"
+  }
+}

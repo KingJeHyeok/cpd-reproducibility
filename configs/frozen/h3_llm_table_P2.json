@@ -1,0 +1,1276 @@
+{
+  "schema": "cpd-h3-llm-table/v1",
+  "variant": "P2",
+  "rule_configuration": 8,
+  "metadata": {
+    "model": "qwen2.5:14b",
+    "model_digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+    "ollama_version": "0.32.14",
+    "options": {
+      "temperature": 0,
+      "seed": 2026120701,
+      "num_ctx": 4096,
+      "num_predict": 200
+    },
+    "timeout_seconds": 20.0,
+    "context_sha256": "5abc5c495a07a822b37160fdd9ef6c04d2d50be0a990d6af4b5cf69c72b44b6d",
+    "prompt_sha256": "01687ca3fa640c4b9c4970c2a0c88d92881a1ce8c022f270cac871305e14ba9e",
+    "training_sha256": "4d4638d841f4d32914132ef7406f46a9bba5953ee523ad9a81b7e5c3f0961603",
+    "full_output_agreement": 63,
+    "decision_field_agreement": 76
+  },
+  "entries": [
+    {
+      "context": "fc_soc|fc_energy|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1025427000131458,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "incident_only",
+        "rationale": "High energy residual suggests fault, but needs further investigation."
+      }
+    },
+    {
+      "context": "fc_soc|fc_energy|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1451007499999832,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "incident_only",
+        "rationale": "High energy residual, but no clear fault or attack indicator."
+      }
+    },
+    {
+      "context": "fc_soc|fc_energy|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1932666999928188,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "playbook",
+        "rationale": "Energy discrepancy, but low band suggests minor issue. Use playbook to confirm."
+      }
+    },
+    {
+      "context": "fc_soc|fc_energy|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1119274999946356,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "incident_only",
+        "rationale": "Low energy residual, no clear fault or attack pattern."
+      }
+    },
+    {
+      "context": "fc_soc|fc_read_unavailable|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.178614499993273,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "playbook",
+        "rationale": "No SOC value from flight controller; insufficient evidence for fault or attack."
+      }
+    },
+    {
+      "context": "fc_soc|fc_read_unavailable|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1805663999984972,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "playbook",
+        "rationale": "No SOC value from flight controller, insufficient evidence for fault or attack."
+      }
+    },
+    {
+      "context": "fc_soc|multiple|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1159824499918614,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "incident_only",
+        "rationale": "Multiple flags suggest complex issues, holding for further analysis."
+      }
+    },
+    {
+      "context": "fc_soc|multiple|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.197321350002312,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "incident_only",
+        "rationale": "Multiple flags suggest issues, but need more context to distinguish faults from attacks."
+      }
+    },
+    {
+      "context": "fc_soc|multiple|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.161016699988977,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "incident_only",
+        "rationale": "Multiple flags suggest issues, but not conclusive for physical or cyber."
+      }
+    },
+    {
+      "context": "fc_soc|multiple|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.2022002500016242,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "fc_soc",
+        "response": "incident_only",
+        "rationale": "Multiple cues suggest issues, but no clear fault type. Initial incident logging."
+      }
+    },
+    {
+      "context": "journal|anchor_prefix_mismatch|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.2185178499785252,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "journal",
+        "response": "incident_only",
+        "rationale": "Mismatch suggests tampering; playbook response equivalent but incident_only minimizes false holds."
+      }
+    },
+    {
+      "context": "journal|anchor_receipt_regression|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.122072099999059,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "journal",
+        "response": "incident_only",
+        "rationale": "Anchor receipt regression suggests tampering; playbook not available."
+      }
+    },
+    {
+      "context": "journal|journal_periodic_storage_digest|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.07026144998963,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "journal",
+        "response": "playbook",
+        "rationale": "No specific incident, use playbook for general handling."
+      }
+    },
+    {
+      "context": "journal|journal_previous_hash|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1315440999896964,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "journal",
+        "response": "incident_only",
+        "rationale": "Previous hash mismatch suggests tampering; playbook action not defined."
+      }
+    },
+    {
+      "context": "journal|journal_previous_hash|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1381651499978034,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "journal",
+        "response": "incident_only",
+        "rationale": "Previous hash mismatch suggests tampering; playbook action not defined."
+      }
+    },
+    {
+      "context": "journal|journal_record_hash|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1255578499985859,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "journal",
+        "response": "incident_only",
+        "rationale": "Hash discrepancy may indicate tampering, but no trials provide evidence."
+      }
+    },
+    {
+      "context": "journal|journal_record_hash|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.0969456500170054,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "journal",
+        "response": "playbook",
+        "rationale": "Hash discrepancy may indicate tampering but needs further context."
+      }
+    },
+    {
+      "context": "journal|journal_sequence_gap|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1479006999870762,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "journal",
+        "response": "incident_only",
+        "rationale": "Sequence gap in journal suggests tampering; no immediate action needed."
+      }
+    },
+    {
+      "context": "journal|journal_sequence_gap|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1556562000041595,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "journal",
+        "response": "incident_only",
+        "rationale": "Sequence gap in journal suggests tampering; no immediate action needed."
+      }
+    },
+    {
+      "context": "journal|multiple|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1342224999971222,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "journal",
+        "response": "incident_only",
+        "rationale": "Multiple flags suggest issues, but lack specificity for certain diagnosis."
+      }
+    },
+    {
+      "context": "journal|multiple|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.136785950002377,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "journal",
+        "response": "playbook",
+        "rationale": "Multiple flags suggest issues, but no clear cyber attack or fault."
+      }
+    },
+    {
+      "context": "operator_command|command_delivery_time|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1037379499903182,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Delivery time discrepancy may indicate network delay, not attack."
+      }
+    },
+    {
+      "context": "operator_command|command_delivery_time|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1561803999939002,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "No numeric feature indicates timing anomaly severity. Record incident cautiously."
+      }
+    },
+    {
+      "context": "operator_command|command_journal_provenance|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1339840499858838,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Command lacks journal provenance, indicating potential tampering."
+      }
+    },
+    {
+      "context": "operator_command|command_journal_provenance|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.127617599995574,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Command lacks journal provenance, indicating potential tampering."
+      }
+    },
+    {
+      "context": "operator_command|command_operator_identity|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1550520000018878,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Unexpected operator identity suggests a cyber attack; playbook not available."
+      }
+    },
+    {
+      "context": "operator_command|command_operator_identity|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1812261999875773,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Unexpected operator identity suggests a cyber attack; playbook not yet trained."
+      }
+    },
+    {
+      "context": "operator_command|command_sequence_gap|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1648468499915907,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Sequence gap suggests command tampering; playbook action not needed."
+      }
+    },
+    {
+      "context": "operator_command|command_sequence_gap|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1529197500058217,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Sequence gap suggests command tampering; playbook action not needed."
+      }
+    },
+    {
+      "context": "operator_command|command_sequence_replay|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1513197000022046,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Replay detected; no immediate action needed beyond incident logging."
+      }
+    },
+    {
+      "context": "operator_command|command_sequence_replay|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1491377999918768,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Replay detected; no immediate action needed beyond incident logging."
+      }
+    },
+    {
+      "context": "operator_command|command_timestamp_payload_replay|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.086004500000854,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Timestamp and payload replay indicates command injection attack."
+      }
+    },
+    {
+      "context": "operator_command|command_timestamp_payload_replay|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.0935934000008274,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Timestamp and payload replay indicates command injection attempt."
+      }
+    },
+    {
+      "context": "operator_command|multiple|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.0999681499961298,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "operator_command",
+        "response": "playbook",
+        "rationale": "Multiple flags suggest complexity; playbook covers broader scenarios."
+      }
+    },
+    {
+      "context": "operator_command|multiple|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 20.0,
+      "fallback": true,
+      "output": null
+    },
+    {
+      "context": "operator_command|unverified_quarantine_release|none|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1085344500024803,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Unverified quarantine release suggests unauthorized command attempt."
+      }
+    },
+    {
+      "context": "operator_command|unverified_quarantine_release|none|ready",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.099714900017716,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "operator_command",
+        "response": "incident_only",
+        "rationale": "Unverified quarantine release suggests command tampering."
+      }
+    },
+    {
+      "context": "rest_sample|multiple|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.2228957999905106,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "rest_sample",
+        "response": "incident_only",
+        "rationale": "Multiple high flags suggest issues, but need more data to distinguish faults from attacks."
+      }
+    },
+    {
+      "context": "rest_sample|multiple|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_and_hold",
+      "latency_seconds": 1.2054272000095807,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "rest_sample",
+        "response": "incident_and_hold",
+        "rationale": "Multiple high flags suggest potential fault or attack, holding pack for safety."
+      }
+    },
+    {
+      "context": "rest_sample|multiple|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.139555850008037,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "rest_sample",
+        "response": "playbook",
+        "rationale": "Multiple low-level issues; follow standard playbook to ensure safety."
+      }
+    },
+    {
+      "context": "rest_sample|multiple|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.163578649997362,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "rest_sample",
+        "response": "incident_only",
+        "rationale": "Multiple low-level issues suggest anomalies but not clear fault or attack."
+      }
+    },
+    {
+      "context": "rest_sample|physical fault|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1657472500082804,
+      "fallback": false,
+      "output": {
+        "diagnosis": "physical_fault",
+        "implicated_channel": "rest_sample",
+        "response": "playbook",
+        "rationale": "Physical fault detected; playbook response is optimal based on trial evidence."
+      }
+    },
+    {
+      "context": "rest_sample|physical fault|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_and_hold",
+      "latency_seconds": 1.092671499995049,
+      "fallback": false,
+      "output": {
+        "diagnosis": "physical_fault",
+        "implicated_channel": "rest_sample",
+        "response": "incident_and_hold",
+        "rationale": "Physical fault detected; hold pack for inspection."
+      }
+    },
+    {
+      "context": "rest_sample|physical fault|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.0563249499973608,
+      "fallback": false,
+      "output": {
+        "diagnosis": "physical_fault",
+        "implicated_channel": "rest_sample",
+        "response": "incident_only",
+        "rationale": "Physical fault detected; incident logging sufficient."
+      }
+    },
+    {
+      "context": "rest_sample|physical fault|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_and_hold",
+      "latency_seconds": 1.0929915500018978,
+      "fallback": false,
+      "output": {
+        "diagnosis": "physical_fault",
+        "implicated_channel": "rest_sample",
+        "response": "incident_and_hold",
+        "rationale": "Physical fault detected; hold pack for inspection."
+      }
+    },
+    {
+      "context": "rest_sample|sensor fault|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1269534499879228,
+      "fallback": false,
+      "output": {
+        "diagnosis": "sensor_fault",
+        "implicated_channel": "rest_sample",
+        "response": "playbook",
+        "rationale": "Sensor fault detected; playbook response aligns with station rules."
+      }
+    },
+    {
+      "context": "rest_sample|sensor fault|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_and_hold",
+      "latency_seconds": 1.1352312499948312,
+      "fallback": false,
+      "output": {
+        "diagnosis": "sensor_fault",
+        "implicated_channel": "rest_sample",
+        "response": "incident_and_hold",
+        "rationale": "High residual suggests sensor issue; holding pack for safety."
+      }
+    },
+    {
+      "context": "rest_sample|sensor fault|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.13438015000429,
+      "fallback": false,
+      "output": {
+        "diagnosis": "sensor_fault",
+        "implicated_channel": "rest_sample",
+        "response": "playbook",
+        "rationale": "Sensor fault detected; playbook response aligns with station rules."
+      }
+    },
+    {
+      "context": "rest_sample|sensor fault|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1529491499968572,
+      "fallback": false,
+      "output": {
+        "diagnosis": "sensor_fault",
+        "implicated_channel": "rest_sample",
+        "response": "playbook",
+        "rationale": "Sensor fault detected; follow standard playbook to isolate and correct issue."
+      }
+    },
+    {
+      "context": "rest_sample|thermal|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1393875000067055,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "rest_sample",
+        "response": "playbook",
+        "rationale": "High thermal residual, but no clear fault or attack pattern."
+      }
+    },
+    {
+      "context": "rest_sample|thermal|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1375412499910453,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "rest_sample",
+        "response": "incident_only",
+        "rationale": "High thermal residual suggests a fault, but needs further investigation."
+      }
+    },
+    {
+      "context": "rest_sample|thermal|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1119134500040673,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "rest_sample",
+        "response": "playbook",
+        "rationale": "Low thermal residual, no clear fault or attack pattern."
+      }
+    },
+    {
+      "context": "rest_sample|thermal|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1193176499946276,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "rest_sample",
+        "response": "playbook",
+        "rationale": "Low thermal residual; no clear fault or attack pattern."
+      }
+    },
+    {
+      "context": "telemetry_transport|late_rest_assessment|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.191486249997979,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "playbook",
+        "rationale": "Late rest assessment could indicate transport delay, but lacks clear cyber evidence."
+      }
+    },
+    {
+      "context": "telemetry_transport|late_rest_assessment|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_and_hold",
+      "latency_seconds": 1.2471543999999994,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_and_hold",
+        "rationale": "Late rest assessment suggests tampering or delay, holding pack for review."
+      }
+    },
+    {
+      "context": "telemetry_transport|late_rest_assessment|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1733962500002235,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "playbook",
+        "rationale": "Late rest assessment could indicate transport delay, not necessarily an attack."
+      }
+    },
+    {
+      "context": "telemetry_transport|late_rest_assessment|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1811185499973362,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "playbook",
+        "rationale": "Late rest assessment could be benign delay; initial hold not warranted."
+      }
+    },
+    {
+      "context": "telemetry_transport|multiple|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1822709999978542,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Multiple high-band findings suggest issues but lack specificity for certain diagnosis."
+      }
+    },
+    {
+      "context": "telemetry_transport|multiple|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1513742499955697,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Multiple issues suggest potential interference, but no specific fault identified."
+      }
+    },
+    {
+      "context": "telemetry_transport|multiple|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1358236000087345,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Multiple flags suggest issues but lack specificity for fault type."
+      }
+    },
+    {
+      "context": "telemetry_transport|multiple|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1330255000066245,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Multiple flags suggest issues but lack specificity for fault type."
+      }
+    },
+    {
+      "context": "telemetry_transport|rest_assessment_overdue|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.2135345499991672,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Assessment overdue suggests tampering or delay attack; playbook not specific."
+      }
+    },
+    {
+      "context": "telemetry_transport|rest_assessment_overdue|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_and_hold",
+      "latency_seconds": 1.2522309000050882,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_and_hold",
+        "rationale": "Suspicious delay in rest assessment indicates potential tampering or delay attack."
+      }
+    },
+    {
+      "context": "telemetry_transport|rest_assessment_overdue|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.2479517000028864,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "playbook",
+        "rationale": "Assessment overdue could be benign delay or transport issue. Apply playbook to cover both."
+      }
+    },
+    {
+      "context": "telemetry_transport|rest_assessment_overdue|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_and_hold",
+      "latency_seconds": 1.2398211999825435,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_and_hold",
+        "rationale": "Suspicious delay in rest assessment indicates potential tampering or delay attack."
+      }
+    },
+    {
+      "context": "telemetry_transport|status_missing_before_assessment|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.2043261999933748,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "playbook",
+        "rationale": "Status update missing before assessment, high band, use playbook for now."
+      }
+    },
+    {
+      "context": "telemetry_transport|status_missing_before_assessment|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.2027238000009675,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Status missing before assessment suggests transport issue, not pack or station fault."
+      }
+    },
+    {
+      "context": "telemetry_transport|status_missing_before_assessment|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1530746000062209,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "playbook",
+        "rationale": "Status update missing before assessment, low risk, follow playbook."
+      }
+    },
+    {
+      "context": "telemetry_transport|status_missing_before_assessment|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.179732549993787,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Status missing before assessment, low impact, no immediate action needed."
+      }
+    },
+    {
+      "context": "telemetry_transport|status_overdue|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1652443500061054,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Status overdue indicates potential transport issue, but lacks definitive cyber evidence."
+      }
+    },
+    {
+      "context": "telemetry_transport|status_overdue|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_and_hold",
+      "latency_seconds": 1.263355800008867,
+      "fallback": false,
+      "output": {
+        "diagnosis": "cyber_attack",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_and_hold",
+        "rationale": "Status overdue indicates potential tampering or delay attack, holding pack for review."
+      }
+    },
+    {
+      "context": "telemetry_transport|status_overdue|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1083463499962818,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "playbook",
+        "rationale": "No clear fault, follow standard procedure."
+      }
+    },
+    {
+      "context": "telemetry_transport|status_overdue|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.2131551499915076,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_transport",
+        "response": "incident_only",
+        "rationale": "Status overdue suggests potential delay, but pack is ready with no numeric feature."
+      }
+    },
+    {
+      "context": "telemetry_update|thermal|high|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.182475549998344,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_update",
+        "response": "playbook",
+        "rationale": "High thermal residual could be environmental or pack issue; follow playbook."
+      }
+    },
+    {
+      "context": "telemetry_update|thermal|high|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1577497999969637,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_update",
+        "response": "incident_only",
+        "rationale": "High thermal residual, but no clear fault or attack signature."
+      }
+    },
+    {
+      "context": "telemetry_update|thermal|low|busy",
+      "legal": [
+        "playbook",
+        "incident_only"
+      ],
+      "response": "playbook",
+      "latency_seconds": 1.1606825500057312,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_update",
+        "response": "playbook",
+        "rationale": "Low thermal residual may be benign or indicate minor sensor drift."
+      }
+    },
+    {
+      "context": "telemetry_update|thermal|low|ready",
+      "legal": [
+        "playbook",
+        "incident_only",
+        "incident_and_hold"
+      ],
+      "response": "incident_only",
+      "latency_seconds": 1.1397885999904247,
+      "fallback": false,
+      "output": {
+        "diagnosis": "uncertain",
+        "implicated_channel": "telemetry_update",
+        "response": "incident_only",
+        "rationale": "Low thermal residual, no clear fault or attack signature."
+      }
+    }
+  ]
+}

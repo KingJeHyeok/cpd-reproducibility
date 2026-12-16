@@ -1,0 +1,18 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "amendment": "[amendment, pre-freeze review, DEV only, TEST unopened]",
+  "reason": "Give each signal its own ambient exceedance calibration before aggregation.",
+  "source": "analysis/cpd/h2_review_methods.py",
+  "params": {
+    "method": "C2",
+    "tail": 0.005,
+    "rate_weight": 1.0,
+    "context": "previous",
+    "model_path": "analysis/cpd/frozen/h2_round2/h2_review_C2_model.json.gz"
+  },
+  "files": {
+    "analysis/cpd/h2_review_methods.py": "48e0dafabf070dd100f31f4dd6bac5fac1d0bd4a3879f174d9ed400f48b1799f",
+    "analysis/cpd/h2_methods.py": "e83d26fd80ab2e7593bc76641723c984072b352b3a5684a40551c000645a9787",
+    "analysis/cpd/frozen/h2_round2/h2_review_C2_model.json.gz": "b7ba03a0b1f4ff7170a49d70a5bdab96d723a69be9824369b880f8c61c23a5a8"
+  }
+}

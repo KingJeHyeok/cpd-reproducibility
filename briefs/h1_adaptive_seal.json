@@ -1,0 +1,7 @@
+{
+  "label": "H1 white-box attack submission seal (DEV only, exploratory)",
+  "module": "h1_adaptive_attack_submission.py",
+  "sha256": "ec53c172b1aca4fee6976f5e6b5016d65db6b391ba486f40ad67d103a8be8d8f",
+  "bytes": 4622,
+  "sealed_utc": "2026-12-15T12:44:09Z"
+}

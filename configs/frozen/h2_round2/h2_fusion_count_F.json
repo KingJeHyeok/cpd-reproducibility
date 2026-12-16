@@ -1,0 +1,16 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "amendment": "[2026-12-07, joint freeze amendment, DEV only, TEST unopened]",
+  "reason": "Allocate the discrete 1% F calibration budget in whole inclusive exceedance counts.",
+  "params": {
+    "components": [
+      "P",
+      "C1"
+    ],
+    "calibration_windows": 817,
+    "max_exceedances": {
+      "P": 0,
+      "C1": 8
+    }
+  }
+}

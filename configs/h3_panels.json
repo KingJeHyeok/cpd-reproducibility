@@ -1,0 +1,15 @@
+{
+  "schema": "cpd-h3-dev-panels/v1",
+  "split": "dev",
+  "library": "dev",
+  "roster_seed_rule": "sim3-roster/v1/<library>/<index>",
+  "scenario_seed_rule": "cpd-h3-scenario/v1/<split>/<index>/<scenario_id>/<q>",
+  "smoke": [
+    {"index": 3000000430000, "configuration": "primary"},
+    {"index": 3000000440000, "configuration": "primary"},
+    {"index": 3000000440001, "configuration": "nominal"}
+  ],
+  "training": {"start": 3000000450000, "stop": 3000000450256, "size": 256, "configuration": "primary"},
+  "selection": {"start": 3000000451000, "stop": 3000000451160, "size": 160, "configuration": "primary"},
+  "clean_cap": {"start": 3000000452000, "stop": 3000000452256, "size": 256, "configuration": "nominal"}
+}

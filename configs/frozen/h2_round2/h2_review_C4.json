@@ -1,0 +1,22 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "amendment": "[amendment, pre-freeze review, DEV only, TEST unopened]",
+  "reason": "Test how much detection is possible from each signal's own history.",
+  "source": "analysis/cpd/h2_review_methods.py",
+  "params": {
+    "method": "C4",
+    "lags": [
+      1
+    ],
+    "alpha": 0.001,
+    "scale_q": 0.95,
+    "temporal_weight": 0.35,
+    "top": 1,
+    "model_path": "analysis/cpd/frozen/h2_round2/h2_review_C4_model.json.gz"
+  },
+  "files": {
+    "analysis/cpd/h2_review_methods.py": "48e0dafabf070dd100f31f4dd6bac5fac1d0bd4a3879f174d9ed400f48b1799f",
+    "analysis/cpd/h2_methods.py": "e83d26fd80ab2e7593bc76641723c984072b352b3a5684a40551c000645a9787",
+    "analysis/cpd/frozen/h2_round2/h2_review_C4_model.json.gz": "21ad0f06188a907cb926ba021b7a93b5bbb16790b47ded3319ee5a02b55460bd"
+  }
+}

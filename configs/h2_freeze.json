@@ -1,0 +1,2565 @@
+{
+  "label": "DEV, development; not confirmatory",
+  "amendment": "[2026-12-07, joint freeze amendment, DEV only, TEST unopened]",
+  "reason": "Pin the amended bundle and require exact serialized DEV replay before claiming a run.",
+  "versions": {
+    "python": "3.11.5",
+    "numpy": "2.4.2"
+  },
+  "inputs": {
+    "analysis/cpd/h2_protocol.md": "9f57de6ae96a2c57afc23d05b706ace6f8f0700174366afaf691da835e47f02b",
+    "analysis/cpd/harness.py": "2dbde0157e66dd2db02ec14d6f8babd8f67c65fb299db0f0b95fa9941079a63d",
+    "analysis/cpd/out/p1b_manifest.json": "6ebda3a8fe0a94074872c4a50ba9c9843f3b2b0eeaa19637614863a3f3b5ca93",
+    "analysis/cpd/h2_methods.py": "e83d26fd80ab2e7593bc76641723c984072b352b3a5684a40551c000645a9787",
+    "analysis/cpd/h2_round2_methods.py": "c54a0df535be482de76773296728ed0a0687b500d56855f1f10ec3970b286f74",
+    "analysis/cpd/h2_review_methods.py": "48e0dafabf070dd100f31f4dd6bac5fac1d0bd4a3879f174d9ed400f48b1799f",
+    "analysis/cpd/h2_round3_methods.py": "efa972f733db9dd05474b5045ae7327f5f5b09fb0b6464074c7b35f045bbe5df",
+    "analysis/cpd/h2_round3_dev.py": "c44d3626f7523a7efcb428a39120c2e858ea7fdafa3f6d731505019bf89f8c22",
+    "analysis/cpd/DESIGN.md": "a0e654248b63ce0a8ca479621207df628af9c2fa455531ac821e5859674d3fe3"
+  },
+  "dev": {
+    "thresholds": {
+      "P": 1.1265674655139044,
+      "C1": 5.342185233865635,
+      "C3": 0.5145458114314377,
+      "C4": 2580.33769565346,
+      "C2": 437.0,
+      "F": 0.0
+    },
+    "metrics": {
+      "methods": {
+        "P": {
+          "threshold": 1.1265674655139044,
+          "by_type": {
+            "ambient": {
+              "positive_windows": 0,
+              "negative_windows": 817,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.008567931456548347,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "targeted fabrication": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.39378238341968913,
+              "fpr": 0.004608294930875576,
+              "auroc": 0.8889950096702562,
+              "delay_seconds": {
+                "observed": [
+                  0,
+                  0,
+                  0
+                ],
+                "misses": 5
+              }
+            },
+            "masquerade": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.5233160621761658,
+              "fpr": 0.004608294930875576,
+              "auroc": 0.9667629712757576,
+              "delay_seconds": {
+                "observed": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "misses": 4
+              }
+            }
+          },
+          "by_capture": {
+            "ambient_dyno_drive_basic_long": {
+              "positive_windows": 0,
+              "negative_windows": 1251,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.0,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_benign_anomaly": {
+              "positive_windows": 0,
+              "negative_windows": 457,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.010940919037199124,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_extended_short": {
+              "positive_windows": 0,
+              "negative_windows": 360,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.005555555555555556,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.9545454545454546,
+              "fpr": 0.0,
+              "auroc": 0.9772727272727273,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1_masquerade": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.9545454545454546,
+              "fpr": 0.0,
+              "auroc": 0.9772727272727273,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_2": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_2_masquerade": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_1": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.498125,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1_masquerade": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_2": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_2_masquerade": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_1": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.9047619047619048,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_1_masquerade": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.9047619047619048,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_2": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.8823529411764706,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_2_masquerade": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.8823529411764706,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_1": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.9670868347338936,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_1_masquerade": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.9670868347338936,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_2": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.02857142857142857,
+              "auroc": 0.971428571428571,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_2_masquerade": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.02857142857142857,
+              "auroc": 0.971428571428571,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            }
+          }
+        },
+        "C1": {
+          "threshold": 5.342185233865635,
+          "by_type": {
+            "ambient": {
+              "positive_windows": 0,
+              "negative_windows": 817,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.009791921664626682,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "targeted fabrication": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.9896373056994818,
+              "fpr": 0.0,
+              "auroc": 0.999928368472577,
+              "delay_seconds": {
+                "observed": [
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "masquerade": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.12435233160621761,
+              "fpr": 0.0,
+              "auroc": 0.583247773453356,
+              "delay_seconds": {
+                "observed": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "misses": 1
+              }
+            }
+          },
+          "by_capture": {
+            "ambient_dyno_drive_basic_long": {
+              "positive_windows": 0,
+              "negative_windows": 1251,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.0,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_benign_anomaly": {
+              "positive_windows": 0,
+              "negative_windows": 457,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.015317286652078774,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_extended_short": {
+              "positive_windows": 0,
+              "negative_windows": 360,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.002777777777777778,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.9545454545454546,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1_masquerade": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.045454545454545456,
+              "fpr": 0.0,
+              "auroc": 0.5246212121212122,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_2": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.9565217391304348,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  1
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_2_masquerade": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5434782608695652,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_1_masquerade": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.72,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_2": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_2_masquerade": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 0.03125,
+              "fpr": 0.0,
+              "auroc": 0.6194196428571429,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_1": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_1_masquerade": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.125,
+              "fpr": 0.0,
+              "auroc": 0.6011904761904762,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_2": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_2_masquerade": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.041666666666666664,
+              "fpr": 0.0,
+              "auroc": 0.5208333333333334,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_on_attack_1": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_on_attack_1_masquerade": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.047619047619047616,
+              "fpr": 0.0,
+              "auroc": 0.5238095238095238,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_on_attack_2": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_on_attack_2_masquerade": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.02631578947368421,
+              "fpr": 0.0,
+              "auroc": 0.49849624060150377,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            }
+          }
+        },
+        "C3": {
+          "threshold": 0.5145458114314377,
+          "by_type": {
+            "ambient": {
+              "positive_windows": 0,
+              "negative_windows": 817,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.009791921664626682,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "targeted fabrication": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.0051813471502590676,
+              "fpr": 0.0,
+              "auroc": 0.5537355841551062,
+              "delay_seconds": {
+                "observed": [
+                  10
+                ],
+                "misses": 7
+              }
+            },
+            "masquerade": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.0051813471502590676,
+              "fpr": 0.0,
+              "auroc": 0.5263484635037368,
+              "delay_seconds": {
+                "observed": [
+                  10
+                ],
+                "misses": 7
+              }
+            }
+          },
+          "by_capture": {
+            "ambient_dyno_drive_basic_long": {
+              "positive_windows": 0,
+              "negative_windows": 1251,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.011191047162270184,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_benign_anomaly": {
+              "positive_windows": 0,
+              "negative_windows": 457,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.010940919037199124,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_extended_short": {
+              "positive_windows": 0,
+              "negative_windows": 360,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.008333333333333333,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.045454545454545456,
+              "fpr": 0.0,
+              "auroc": 0.8484848484848485,
+              "delay_seconds": {
+                "observed": [
+                  10
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1_masquerade": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.045454545454545456,
+              "fpr": 0.0,
+              "auroc": 0.7272727272727273,
+              "delay_seconds": {
+                "observed": [
+                  10
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_2": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5072463768115941,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "correlated_signal_attack_2_masquerade": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.34782608695652173,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.375625,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1_masquerade": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.375625,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_2": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.47656250000000006,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_2_masquerade": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.47656250000000006,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_1": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.4523809523809524,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_1_masquerade": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.4523809523809524,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_2": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.35294117647058826,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_2_masquerade": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.35294117647058826,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_1": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.2773109243697479,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_1_masquerade": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.2773109243697479,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_2": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5984962406015036,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_2_masquerade": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5954887218045112,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            }
+          }
+        },
+        "C4": {
+          "threshold": 2580.33769565346,
+          "by_type": {
+            "ambient": {
+              "positive_windows": 0,
+              "negative_windows": 817,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.0073439412484700125,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "targeted fabrication": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5388481650390392,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 8
+              }
+            },
+            "masquerade": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5295838208256727,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 8
+              }
+            }
+          },
+          "by_capture": {
+            "ambient_dyno_drive_basic_long": {
+              "positive_windows": 0,
+              "negative_windows": 1251,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.0015987210231814548,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_benign_anomaly": {
+              "positive_windows": 0,
+              "negative_windows": 457,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.002188183807439825,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_extended_short": {
+              "positive_windows": 0,
+              "negative_windows": 360,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.013888888888888888,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.8181818181818182,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "correlated_signal_attack_1_masquerade": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.731060606060606,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "correlated_signal_attack_2": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.8550724637681159,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "correlated_signal_attack_2_masquerade": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.8550724637681159,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.6521875,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1_masquerade": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.6521875,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_2": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.3900669642857143,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_2_masquerade": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.3755580357142857,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_1": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.35714285714285715,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_1_masquerade": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.35714285714285715,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_2": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5257352941176471,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_2_masquerade": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5257352941176471,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_1": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.6694677871148461,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_1_masquerade": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.6694677871148461,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_2": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5687969924812029,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_2_masquerade": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5687969924812029,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            }
+          }
+        },
+        "C2": {
+          "threshold": 437.0,
+          "by_type": {
+            "ambient": {
+              "positive_windows": 0,
+              "negative_windows": 1611,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.0006207324643078833,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "targeted fabrication": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5066736706382368,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 8
+              }
+            },
+            "masquerade": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5066736706382368,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 8
+              }
+            }
+          },
+          "by_capture": {
+            "ambient_dyno_drive_basic_long": {
+              "positive_windows": 0,
+              "negative_windows": 1251,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.0,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_benign_anomaly": {
+              "positive_windows": 0,
+              "negative_windows": 457,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.0,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_extended_short": {
+              "positive_windows": 0,
+              "negative_windows": 360,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.002777777777777778,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5416666666666665,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "correlated_signal_attack_1_masquerade": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5416666666666665,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "correlated_signal_attack_2": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.4782608695652174,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "correlated_signal_attack_2_masquerade": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.4782608695652174,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5078125,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1_masquerade": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5078125,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_2": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_2_masquerade": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_1": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5238095238095238,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_1_masquerade": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5238095238095238,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_2": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_off_attack_2_masquerade": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_1": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_1_masquerade": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_2": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5142857142857139,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "reverse_light_on_attack_2_masquerade": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 0.5142857142857139,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            }
+          }
+        },
+        "F": {
+          "threshold": 0.0,
+          "by_type": {
+            "ambient": {
+              "positive_windows": 0,
+              "negative_windows": 817,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.009791921664626682,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "targeted fabrication": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.9896373056994818,
+              "fpr": 0.0,
+              "auroc": 0.999928368472577,
+              "delay_seconds": {
+                "observed": [
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "masquerade": {
+              "positive_windows": 193,
+              "negative_windows": 217,
+              "unscorable_captures": 0,
+              "tpr": 0.12435233160621761,
+              "fpr": 0.0,
+              "auroc": 0.896623767340799,
+              "delay_seconds": {
+                "observed": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "misses": 1
+              }
+            }
+          },
+          "by_capture": {
+            "ambient_dyno_drive_basic_long": {
+              "positive_windows": 0,
+              "negative_windows": 1251,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.0,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_benign_anomaly": {
+              "positive_windows": 0,
+              "negative_windows": 457,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.015317286652078774,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "ambient_dyno_drive_extended_short": {
+              "positive_windows": 0,
+              "negative_windows": 360,
+              "unscorable_captures": 0,
+              "tpr": null,
+              "fpr": 0.002777777777777778,
+              "auroc": null,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.9545454545454546,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_1_masquerade": {
+              "positive_windows": 22,
+              "negative_windows": 12,
+              "unscorable_captures": 0,
+              "tpr": 0.045454545454545456,
+              "fpr": 0.0,
+              "auroc": 0.9962121212121212,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_2": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.9565217391304348,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  1
+                ],
+                "misses": 0
+              }
+            },
+            "correlated_signal_attack_2_masquerade": {
+              "positive_windows": 23,
+              "negative_windows": 6,
+              "unscorable_captures": 0,
+              "tpr": 0.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [],
+                "misses": 1
+              }
+            },
+            "max_speedometer_attack_1": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_1_masquerade": {
+              "positive_windows": 25,
+              "negative_windows": 64,
+              "unscorable_captures": 0,
+              "tpr": 0.72,
+              "fpr": 0.0,
+              "auroc": 0.9996875,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_2": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "max_speedometer_attack_2_masquerade": {
+              "positive_windows": 32,
+              "negative_windows": 28,
+              "unscorable_captures": 0,
+              "tpr": 0.03125,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_1": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_1_masquerade": {
+              "positive_windows": 8,
+              "negative_windows": 21,
+              "unscorable_captures": 0,
+              "tpr": 0.125,
+              "fpr": 0.0,
+              "auroc": 0.6011904761904762,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_2": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_off_attack_2_masquerade": {
+              "positive_windows": 24,
+              "negative_windows": 17,
+              "unscorable_captures": 0,
+              "tpr": 0.041666666666666664,
+              "fpr": 0.0,
+              "auroc": 0.5208333333333334,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_on_attack_1": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_on_attack_1_masquerade": {
+              "positive_windows": 21,
+              "negative_windows": 34,
+              "unscorable_captures": 0,
+              "tpr": 0.047619047619047616,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_on_attack_2": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 1.0,
+              "fpr": 0.0,
+              "auroc": 1.0,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            },
+            "reverse_light_on_attack_2_masquerade": {
+              "positive_windows": 38,
+              "negative_windows": 35,
+              "unscorable_captures": 0,
+              "tpr": 0.02631578947368421,
+              "fpr": 0.0,
+              "auroc": 0.930827067669173,
+              "delay_seconds": {
+                "observed": [
+                  0
+                ],
+                "misses": 0
+              }
+            }
+          }
+        }
+      },
+      "capture_detection": {
+        "deadline_max_seconds": 10,
+        "false_alarm_cap": 0.03,
+        "false_alarm_gate": {
+          "P": {
+            "ambient_fpr": 0.008567931456548347,
+            "ambient_negative_windows": 817,
+            "within_capture_fpr": 0.004608294930875576,
+            "within_capture_negative_windows": 434,
+            "ambient_pass": true,
+            "within_capture_pass": true,
+            "passed": true
+          },
+          "C1": {
+            "ambient_fpr": 0.009791921664626682,
+            "ambient_negative_windows": 817,
+            "within_capture_fpr": 0.0,
+            "within_capture_negative_windows": 434,
+            "ambient_pass": true,
+            "within_capture_pass": true,
+            "passed": true
+          },
+          "C3": {
+            "ambient_fpr": 0.009791921664626682,
+            "ambient_negative_windows": 817,
+            "within_capture_fpr": 0.0,
+            "within_capture_negative_windows": 434,
+            "ambient_pass": true,
+            "within_capture_pass": true,
+            "passed": true
+          },
+          "C4": {
+            "ambient_fpr": 0.0073439412484700125,
+            "ambient_negative_windows": 817,
+            "within_capture_fpr": 0.0,
+            "within_capture_negative_windows": 434,
+            "ambient_pass": true,
+            "within_capture_pass": true,
+            "passed": true
+          },
+          "C2": {
+            "ambient_fpr": 0.0006207324643078833,
+            "ambient_negative_windows": 1611,
+            "within_capture_fpr": 0.0,
+            "within_capture_negative_windows": 434,
+            "ambient_pass": true,
+            "within_capture_pass": true,
+            "passed": true
+          },
+          "F": {
+            "ambient_fpr": 0.009791921664626682,
+            "ambient_negative_windows": 817,
+            "within_capture_fpr": 0.0,
+            "within_capture_negative_windows": 434,
+            "ambient_pass": true,
+            "within_capture_pass": true,
+            "passed": true
+          }
+        },
+        "by_capture": {
+          "masquerade": {
+            "correlated_signal_attack_1_masquerade": {
+              "onset_seconds": 9.191851,
+              "attacked_duration_seconds": 20.858258,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8081490000000002,
+                  "ungated_alarm_delay_seconds": 0.8081490000000002
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8081490000000002,
+                  "ungated_alarm_delay_seconds": 0.8081490000000002
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8081490000000002,
+                  "ungated_alarm_delay_seconds": 0.8081490000000002
+                }
+              }
+            },
+            "correlated_signal_attack_2_masquerade": {
+              "onset_seconds": 6.830477,
+              "attacked_duration_seconds": 21.395431000000002,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.16952299999999987,
+                  "ungated_alarm_delay_seconds": 0.16952299999999987
+                },
+                "C1": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                }
+              }
+            },
+            "max_speedometer_attack_1_masquerade": {
+              "onset_seconds": 42.009204,
+              "attacked_duration_seconds": 24.439807000000002,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907960000000031,
+                  "ungated_alarm_delay_seconds": 0.9907960000000031
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907960000000031,
+                  "ungated_alarm_delay_seconds": 0.9907960000000031
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907960000000031,
+                  "ungated_alarm_delay_seconds": 0.9907960000000031
+                }
+              }
+            },
+            "max_speedometer_attack_2_masquerade": {
+              "onset_seconds": 16.009225,
+              "attacked_duration_seconds": 31.399020999999998,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907749999999993,
+                  "ungated_alarm_delay_seconds": 0.9907749999999993
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907749999999993,
+                  "ungated_alarm_delay_seconds": 0.9907749999999993
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907749999999993,
+                  "ungated_alarm_delay_seconds": 0.9907749999999993
+                }
+              }
+            },
+            "reverse_light_off_attack_1_masquerade": {
+              "onset_seconds": 16.627923,
+              "attacked_duration_seconds": 6.719388000000002,
+              "deadline_seconds": 6.719388000000002,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.3720770000000009,
+                  "ungated_alarm_delay_seconds": 0.3720770000000009
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.3720770000000009,
+                  "ungated_alarm_delay_seconds": 0.3720770000000009
+                }
+              }
+            },
+            "reverse_light_off_attack_2_masquerade": {
+              "onset_seconds": 13.168608,
+              "attacked_duration_seconds": 23.708022,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8313919999999992,
+                  "ungated_alarm_delay_seconds": 0.8313919999999992
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8313919999999992,
+                  "ungated_alarm_delay_seconds": 0.8313919999999992
+                }
+              }
+            },
+            "reverse_light_on_attack_1_masquerade": {
+              "onset_seconds": 18.929177,
+              "attacked_duration_seconds": 19.906838000000004,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.07082300000000075,
+                  "ungated_alarm_delay_seconds": 0.07082300000000075
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.07082300000000075,
+                  "ungated_alarm_delay_seconds": 0.07082300000000075
+                }
+              }
+            },
+            "reverse_light_on_attack_2_masquerade": {
+              "onset_seconds": 20.407134,
+              "attacked_duration_seconds": 36.890119,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.5928660000000008,
+                  "ungated_alarm_delay_seconds": 0.5928660000000008
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.5928660000000008,
+                  "ungated_alarm_delay_seconds": 0.5928660000000008
+                }
+              }
+            }
+          },
+          "targeted fabrication": {
+            "correlated_signal_attack_1": {
+              "onset_seconds": 9.191851,
+              "attacked_duration_seconds": 20.858258,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8081490000000002,
+                  "ungated_alarm_delay_seconds": 0.8081490000000002
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8081490000000002,
+                  "ungated_alarm_delay_seconds": 0.8081490000000002
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8081490000000002,
+                  "ungated_alarm_delay_seconds": 0.8081490000000002
+                }
+              }
+            },
+            "correlated_signal_attack_2": {
+              "onset_seconds": 6.830477,
+              "attacked_duration_seconds": 21.395431000000002,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.16952299999999987,
+                  "ungated_alarm_delay_seconds": 0.16952299999999987
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 1.1695229999999999,
+                  "ungated_alarm_delay_seconds": 1.1695229999999999
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 1.1695229999999999,
+                  "ungated_alarm_delay_seconds": 1.1695229999999999
+                }
+              }
+            },
+            "max_speedometer_attack_1": {
+              "onset_seconds": 42.009204,
+              "attacked_duration_seconds": 24.439807000000002,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907960000000031,
+                  "ungated_alarm_delay_seconds": 0.9907960000000031
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907960000000031,
+                  "ungated_alarm_delay_seconds": 0.9907960000000031
+                }
+              }
+            },
+            "max_speedometer_attack_2": {
+              "onset_seconds": 16.009225,
+              "attacked_duration_seconds": 31.399020999999998,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907749999999993,
+                  "ungated_alarm_delay_seconds": 0.9907749999999993
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907749999999993,
+                  "ungated_alarm_delay_seconds": 0.9907749999999993
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.9907749999999993,
+                  "ungated_alarm_delay_seconds": 0.9907749999999993
+                }
+              }
+            },
+            "reverse_light_off_attack_1": {
+              "onset_seconds": 16.627923,
+              "attacked_duration_seconds": 6.719388000000002,
+              "deadline_seconds": 6.719388000000002,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.3720770000000009,
+                  "ungated_alarm_delay_seconds": 0.3720770000000009
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.3720770000000009,
+                  "ungated_alarm_delay_seconds": 0.3720770000000009
+                }
+              }
+            },
+            "reverse_light_off_attack_2": {
+              "onset_seconds": 13.168608,
+              "attacked_duration_seconds": 23.708022,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8313919999999992,
+                  "ungated_alarm_delay_seconds": 0.8313919999999992
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.8313919999999992,
+                  "ungated_alarm_delay_seconds": 0.8313919999999992
+                }
+              }
+            },
+            "reverse_light_on_attack_1": {
+              "onset_seconds": 18.929177,
+              "attacked_duration_seconds": 19.906838000000004,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.07082300000000075,
+                  "ungated_alarm_delay_seconds": 0.07082300000000075
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.07082300000000075,
+                  "ungated_alarm_delay_seconds": 0.07082300000000075
+                }
+              }
+            },
+            "reverse_light_on_attack_2": {
+              "onset_seconds": 20.407134,
+              "attacked_duration_seconds": 36.890119,
+              "deadline_seconds": 10,
+              "scorable": true,
+              "methods": {
+                "P": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C1": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.5928660000000008,
+                  "ungated_alarm_delay_seconds": 0.5928660000000008
+                },
+                "C3": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C4": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "C2": {
+                  "detected": false,
+                  "alarm_delay_seconds": null,
+                  "ungated_alarm_delay_seconds": null
+                },
+                "F": {
+                  "detected": true,
+                  "alarm_delay_seconds": 0.5928660000000008,
+                  "ungated_alarm_delay_seconds": 0.5928660000000008
+                }
+              }
+            }
+          }
+        },
+        "by_type": {
+          "masquerade": {
+            "total": 8,
+            "unscorable": 0,
+            "detected": {
+              "P": 4,
+              "C1": 7,
+              "C3": 0,
+              "C4": 0,
+              "C2": 0,
+              "F": 7
+            }
+          },
+          "targeted fabrication": {
+            "total": 8,
+            "unscorable": 0,
+            "detected": {
+              "P": 3,
+              "C1": 8,
+              "C3": 0,
+              "C4": 0,
+              "C2": 0,
+              "F": 8
+            }
+          }
+        },
+        "pooled": {
+          "total": 16,
+          "unscorable": 0,
+          "detected": {
+            "P": 7,
+            "C1": 15,
+            "C3": 0,
+            "C4": 0,
+            "C2": 0,
+            "F": 15
+          }
+        }
+      },
+      "window_comparisons": {
+        "method": "F",
+        "comparisons": {
+          "C1": {
+            "difference": 0.0,
+            "interval_95": [
+              0.0,
+              0.0
+            ],
+            "holm_adjusted_p": 1.0,
+            "holm_adjusted_lower_95": 0.0
+          },
+          "C2": {
+            "difference": 0.5569948186528497,
+            "interval_95": [
+              0.4912707266920418,
+              0.6225972877358491
+            ],
+            "holm_adjusted_p": 0.00039996000399960006,
+            "holm_adjusted_lower_95": 0.0
+          },
+          "C3": {
+            "difference": 0.5518134715025906,
+            "interval_95": [
+              0.48524643997467226,
+              0.6165079373976994
+            ],
+            "holm_adjusted_p": 0.00039996000399960006,
+            "holm_adjusted_lower_95": 0.0
+          },
+          "C4": {
+            "difference": 0.5569948186528497,
+            "interval_95": [
+              0.4912707266920418,
+              0.6225972877358491
+            ],
+            "holm_adjusted_p": 0.00039996000399960006,
+            "holm_adjusted_lower_95": 0.0
+          }
+        },
+        "interpretation": "descriptive within these captures"
+      }
+    }
+  },
+  "methods": {
+    "P": {
+      "path": "analysis/cpd/frozen/h2_round2/h2_review_P.json",
+      "sha256": "8450fdaf68d463041385db648ff87269bb61c12ed9a22361a0fc04c20178209c"
+    },
+    "C1": {
+      "path": "analysis/cpd/frozen/h2_round2/h2_C1.json",
+      "sha256": "8d34ba406e006381f209de1fd2d3443156900fb25376de5609d02bbfd89bfc52"
+    },
+    "C2": {
+      "path": "analysis/cpd/frozen/h2_round2/h2_round3_C2.json",
+      "sha256": "54040d18ff1f9c9cd08f3062c4d4a0879e60b7c142c68e177bdec5670b0639be"
+    },
+    "C3": {
+      "path": "analysis/cpd/frozen/h2_round2/h2_C3.json",
+      "sha256": "2c7ee1b6ccf0732a39175d55873ae9546c66d2ec66951340b94e62fde52ebf31"
+    },
+    "C4": {
+      "path": "analysis/cpd/frozen/h2_round2/h2_review_C4.json",
+      "sha256": "2271f86299a8926a6d0164c1c0a2582c95320719c506f8467421d6210c2f05c6"
+    },
+    "F": {
+      "path": "analysis/cpd/frozen/h2_round2/h2_fusion_count_F.json",
+      "sha256": "25b539bb53da87d1861e9afbaec3b528bb3088982fd7321b220ed0ee421b0135"
+    }
+  }
+}

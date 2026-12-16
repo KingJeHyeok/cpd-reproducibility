@@ -1,0 +1,14 @@
+{
+  "params": {
+    "method": "C1",
+    "tail": 0.0,
+    "top": 1,
+    "use_center": true,
+    "model_path": "analysis/cpd/frozen/h2_C1_model.json.gz"
+  },
+  "source": "analysis/cpd/h2_methods.py",
+  "files": {
+    "analysis/cpd/h2_methods.py": "e83d26fd80ab2e7593bc76641723c984072b352b3a5684a40551c000645a9787",
+    "analysis/cpd/frozen/h2_C1_model.json.gz": "2b2d9c6693544822d2a779f2ee43b8cb77a4e4826983eb0815c06e95afada253"
+  }
+}

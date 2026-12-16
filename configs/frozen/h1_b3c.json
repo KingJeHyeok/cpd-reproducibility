@@ -1,0 +1,17 @@
+{
+  "source": "analysis/cpd/h1_methods.py",
+  "params": {
+    "match": false,
+    "robust": false,
+    "method": "B3c",
+    "k": 55,
+    "window": 55,
+    "combine": "max",
+    "per_cell_calibration": null,
+    "fixed_rank": true,
+    "calibration": 200
+  },
+  "files": {
+    "analysis/cpd/h1_methods.py": "84144264d272ea61b2c5fc5b57e2ce46e9de836ad08c04f7960159ef23f491fe"
+  }
+}
