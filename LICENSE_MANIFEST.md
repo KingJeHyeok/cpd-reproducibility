@@ -61,10 +61,16 @@ deposit** (the bundle ships `analysis/cpd/` and `paper/cpd/` only). Consequences
   two ShareAlike sources) via the companion pipeline. The deposit does not redistribute it; §3 applies
   to anyone reconstructing it.
 
-⟨AUTHOR⟩ Two optional decisions: (i) ship the companion simulator *code* (`e2e3_replay.py`, `dt_sim.py`
-and their import closure — MIT) so full re-simulation needs only the calibration rebuilt via recipe;
-(ii) deposit the exact Plett files used to a non-commercial Zenodo record and cite that DOI (clean fix
-for the no-DOI toolbox below).
+**Do not vendor the simulator into this deposit.** Its import closure is **78 companion modules
+(~1 MB)** spanning the separate companion study (ablation, fleet, RAG, ledger, and detector-variant
+code unrelated to H3), traced 2026-12-16. Re-simulation should therefore **reference** the companion
+simulation-model pipeline as a separate artifact, not copy it here; the CPD deposit stays scoped to the
+CPD-specific detector, harness, configs, and committed results. ⟨AUTHOR⟩ If you want full re-simulation
+to be self-contained, archive the companion simulation model as its own deposit (same authors, MIT
+code + recipe-rebuilt calibration) and cite its DOI here; otherwise the reference above is sufficient
+for the paper's claims, since the shipped artifacts already let a reader verify every reported H3
+endpoint. For the no-DOI Plett toolbox, prefer depositing the exact files used to a non-commercial
+Zenodo record and citing that DOI (see the §3 bullet below).
 
 ## 3. The ShareAlike / NonCommercial resolution (Tier B only)
 
