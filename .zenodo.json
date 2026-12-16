@@ -3,11 +3,11 @@
   "upload_type": "software",
   "description": "Code, frozen configurations, pre-registration protocols, single-use TEST ledgers, input hashes, primary decisions, aggregate and stratified results, run logs, and rebuild recipes for the three pre-registered studies (H1 per-pack physical consistency; H2 CAN cross-signal consistency; H3 closed D1-D6 station defence loop) reported in the IEEE Access paper. Raw source battery datasets and the derived station-calibration inputs that combine ShareAlike and NonCommercial-ShareAlike sources are NOT redistributed; see recipes/ to re-fetch and rebuild them and hashes/INPUT_HASHES.sha256 to verify. Three large DEV diagnostic dumps are listed in LARGE_FILES.sha256 rather than shipped. Model weights are identified by tag and digest only. Code is MIT; the paper's own records are CC BY 4.0; see LICENSE_MANIFEST.md.",
   "creators": [
-    {"name": "Ahn, Je Hyeok", "affiliation": "Kumoh National Institute of Technology"},
+    {"name": "Ahn, Je Hyeok", "affiliation": "Kumoh National Institute of Technology", "orcid": "0009-0003-2927-5155"},
     {"name": "Baek, Jun-Hye", "affiliation": "Kumoh National Institute of Technology"},
     {"name": "Yang, Heui-Kyeong", "affiliation": "Kumoh National Institute of Technology"},
-    {"name": "Kim, Dong-Seong", "affiliation": "Kumoh National Institute of Technology"},
-    {"name": "Lee, Jae-Min", "affiliation": "Kumoh National Institute of Technology"}
+    {"name": "Kim, Dong-Seong", "affiliation": "Kumoh National Institute of Technology", "orcid": "0000-0002-2977-5964"},
+    {"name": "Lee, Jae-Min", "affiliation": "Kumoh National Institute of Technology", "orcid": "0000-0001-6885-5185"}
   ],
   "license": "MIT",
   "access_right": "open",

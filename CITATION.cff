@@ -6,6 +6,7 @@ authors:
   - family-names: "Ahn"
     given-names: "Je Hyeok"
     affiliation: "Kumoh National Institute of Technology"
+    orcid: "https://orcid.org/0009-0003-2927-5155"
   - family-names: "Baek"
     given-names: "Jun-Hye"
     affiliation: "Kumoh National Institute of Technology"
@@ -15,9 +16,11 @@ authors:
   - family-names: "Kim"
     given-names: "Dong-Seong"
     affiliation: "Kumoh National Institute of Technology"
+    orcid: "https://orcid.org/0000-0002-2977-5964"
   - family-names: "Lee"
     given-names: "Jae-Min"
     affiliation: "Kumoh National Institute of Technology"
+    orcid: "https://orcid.org/0000-0001-6885-5185"
 license: MIT
 version: v1.0.0
 date-released: "2026-12-16"
