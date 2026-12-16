@@ -92,9 +92,10 @@ Zenodo record and citing that DOI (see the §3 bullet below).
   `http://mocha-java.uccs.edu/BMS1/CH02/ESCtoolbox.zip`, size `1,189,898,118` bytes, Last-Modified
   `2023-07-24`, Web Archive fallback
   `http://web.archive.org/web/20230103094538/http://mocha-java.uccs.edu/BMS1/CH02/ESCtoolbox.zip`.
-  ⟨AUTHOR⟩ Add the SHA-256 of the exact copy you used (compute locally — the file is ~1.19 GB, not
-  downloaded here), or, cleaner, deposit the used files to a non-commercial Zenodo record under
-  CC BY-NC-SA 4.0 and cite that DOI instead of the bare URL.
+  SHA-256 `104fc98dcad5edfcf25f0faa64e46e6ef64c1ae798d0378fe974ebd50a1a85c6` (full archive, downloaded
+  and verified 2026-12-16; the size and Last-Modified `Mon, 24 Jul 2023 15:03:30 GMT` match the audit,
+  so this pins the exact current server file). ⟨AUTHOR⟩ Optionally deposit the used files to a
+  non-commercial Zenodo record under CC BY-NC-SA 4.0 and cite that DOI for a persistent identifier.
 - **Model weights:** never redistribute; list tag + digest. Qwen2.5-14B Apache-2.0; nomic-embed-text
   v1.5 Apache-2.0; Meta-Llama-3-8B-Instruct under the Llama 3 Community License; Ollama and
   llama.cpp MIT.
